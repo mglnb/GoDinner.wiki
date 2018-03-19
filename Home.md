@@ -1,4 +1,6 @@
-<img alt="Logo Senac" style="display: block; margin 0 auto;" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
+<div style="text-align: center;">
+<img alt="Logo Senac" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
+</div>  
 
 ***
 ## Orientando
