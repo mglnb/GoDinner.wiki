@@ -11,7 +11,7 @@ Professor Mestre Angelo Gonçalves Luz
 
 
 <div align="center">
-   <img alt="Real Taste" src="https://mglnb.github.io/RealTaste/public/Logo/logo.svg">
+   <img alt="Real Taste" src="https://mglnb.github.io/RealTaste/public/Logo-Final/Logo-RPrancheta 1xxhdpi.png">
 </div> 
 
 # RealTaste
