@@ -27,9 +27,9 @@ O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades 
   
 O sistema conta com tecnologias onde o cliente pode se cadastrar, visualizar cardápio, reservar uma mesa, realizar o pedido, identificar quais mesas estão sendo ocupadas em tempo real através de uma tecnologia que mostra a planta do estabelecimento destacando as mesas ocupadas no momento da consulta, receber notificações sobre o pedido informando o estado de produção, o mesmo terá tanto acesso pelo aplicativo próprio do sistema quanto pelo sistema web que é responsivo a dispositivos móveis.  
   
-Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante no sistema, tendo assim acesso a rede social interna do sistema, podendo assim realizar postagens, criar promoções e divulgar seu restaurante.
+Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante, tendo assim acesso a rede social interna do sistema, podendo realizar postagens, criar promoções e divulgar seu restaurante.
   
-Poderá também, cadastrar pedidos, cadastrar cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.
+Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.
   
 Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.
 
@@ -56,7 +56,8 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 * Reservar mesa (se estabelecimento permitir)
 * Ocupar mesa
 * Navegar na rede social interna
-* Interagir na rede social interna com comentários, _likes_ e compartilhamento
+* Interagir na rede social interna com comentários, _likes_ e compartilhamento  
+  
 ## Não Funcionais Igualmente para os dois
 * Funcionará tanto Web quanto Mobile
 * Utilizar React para Web
