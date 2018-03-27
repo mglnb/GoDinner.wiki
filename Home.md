@@ -2,13 +2,15 @@
    <img alt="Logo Senac" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
 </div>  
 
-
+***
+  
 ## Orientando
 Miguel Novack Boanova - miguelboanova@hotmail.com
 
 ## Orientador
 Professor Mestre Angelo Gonçalves Luz  
-
+  
+***
 
 <div align="center" >
    <img alt="Real Taste" width="350px" src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png">
