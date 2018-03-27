@@ -10,8 +10,8 @@ Miguel Novack Boanova - miguelboanova@hotmail.com
 Professor Mestre Angelo Gonçalves Luz  
 
 
-<div align="center">
-   <img alt="Real Taste" src="https://mglnb.github.io/RealTaste/public/Logo-Final/Logo-RPrancheta 1xxhdpi.png">
+<div align="center" >
+   <img alt="Real Taste" width="350px" src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png">
 </div> 
 
 # RealTaste
