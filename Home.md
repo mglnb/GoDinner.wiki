@@ -1,31 +1,63 @@
-<div style="text-align:center;">
+<div align="center">
    <img alt="Logo Senac" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
 </div>  
 
-***
-## Orientando
-Nome: Miguel Novack Boanova  
-E-mail: miguelboanova@hotmail.com
-***
-## Orientador
-Nome: Professor Mestre Angelo Gonçalves Luz  
-***
 
-![Logo RealTaste](https://mglnb.github.io/RealTaste/public/Logo/4x/Logoxxxhdpi.png)
+## Orientando
+Miguel Novack Boanova - miguelboanova@hotmail.com
+
+## Orientador
+Professor Mestre Angelo Gonçalves Luz  
+
+
+<div align="center">
+   <img alt="Real Taste" src="https://mglnb.github.io/RealTaste/public/Logo/logo.svg">
+</div> 
+
 # RealTaste
 ### Plataforma para gerenciamento de pedidos de restaurantes e lancherias.
 
 # Motivação/Justificativa
 Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.
 
-# Objetivos [WIP]
-### Gerais
+# Objetivos
+O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  
+  
+O sistema conta com tecnologias onde o cliente pode se cadastrar, visualizar cardápio, reservar uma mesa, realizar o pedido, identificar quais mesas estão sendo ocupadas em tempo real através de uma tecnologia que mostra a planta do estabelecimento destacando as mesas ocupadas no momento da consulta, receber notificações sobre o pedido informando o estado de produção, o mesmo terá tanto acesso pelo aplicativo próprio do sistema quanto pelo sistema web que é responsivo a dispositivos móveis.  
+  
+Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante no sistema, tendo assim acesso a rede social interna do sistema, podendo assim realizar postagens, criar promoções e divulgar seu restaurante.
+  
+Poderá também, cadastrar pedidos, cadastrar cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.
+  
+Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.
 
-### Específicos
+# Requisitos
 
-# Requisitos [WIP]
+## Restaurante
 ### Funcionais
-
-### Não Funcionais
-
+* Gerenciamento de Restaurantes
+* Gerenciamento de Clientes
+* Gerenciamento de Pedidos
+* Gerenciamento de Mesas
+* Gerenciamento de Cardápio
+* Gerenciamento de Reservar (Opcional)
+* Modelar Planta do Restaurante
+* Gerenciar postagens na rede social interna
+* Ativar promoções no cardápio
+## Cliente
+### Funcionais
+* Cadastrar-se
+* Editar perfil
+* Realizar pedido
+* Verificar andamento do pedido
+* Verificar mesas ocupadas em tempo real
+* Reservar mesa (se estabelecimento permitir)
+* Ocupar mesa
+* Navegar na rede social interna
+* Interagir na rede social interna com comentários, _likes_ e compartilhamento
+## Não Funcionais Igualmente para os dois
+* Funcionará tanto Web quanto Mobile
+* Utilizar React para Web
+* Utilizar React Native para Mobile
+* Utilizar API de cep para cadastros
 # Cronograma [WIP]
