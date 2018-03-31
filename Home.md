@@ -34,33 +34,41 @@ Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesa
 Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.
 
 # Requisitos
+### Funcionais
 
-## Restaurante
-### Funcionais
-* Gerenciamento de Restaurantes
-* Gerenciamento de Clientes
-* Gerenciamento de Pedidos
-* Gerenciamento de Mesas
-* Gerenciamento de Cardápio
-* Gerenciamento de Reservar (Opcional)
-* Modelar Planta do Restaurante
-* Gerenciar postagens na rede social interna
-* Ativar promoções no cardápio
-## Cliente
-### Funcionais
-* Cadastrar-se
-* Editar perfil
-* Realizar pedido
-* Verificar andamento do pedido
-* Verificar mesas ocupadas em tempo real
-* Reservar mesa (se estabelecimento permitir)
-* Ocupar mesa
-* Navegar na rede social interna
-* Interagir na rede social interna com comentários, _likes_ e compartilhamento  
-  
+* Restaurante
+  * Gerenciamento de Restaurantes  
+  O sistema permitirá cadastrar, editar e excluir restaurantes
+  * Gerenciamento de Clientes  
+  O sistema permitirá a visualização de clientes  
+  * Gerenciamento de Pedidos  
+  O sistema permitirá cadastrar, editar e excluir pedidos
+  * Gerenciamento de Mesas  
+  O sistema permitirá cadastrar, editar e excluir mesas
+  * Gerenciamento de Cardápio  
+  O sistema permitirá cadastrar, editar e excluir e ativar promoções no cardápio
+  * Gerenciamento de Reservas (Opcional)  
+  O sistema permitirá que o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
+  * Modelar Planta do Restaurante  
+  O sistema contará com uma tecnologia para criação de planta.
+  * Gerenciar postagens na rede social interna  
+  O sistema permitirá cadastrar, editar e excluir postagens
+* Cliente
+  * Gerenciamento de Perfil  
+  O cliente poderá se cadastrar, editar e excluir seu perfil  
+  * Gerenciamento de Pedidos  
+  O cliente poderá realizar pedidos, visualizar o andamento e cancelar.
+  * Verificar mesas ocupadas em tempo real  
+  O cliente poderá verificar quais mesas estão ocupadas através da planta
+  * Gerenciamento de Reservas  
+  O cliente poderá reservar e cancelar sua reserva.    
+  * Ocupar mesa  
+  O cliente poderá alterar o estado da mesa para ocupada.  
+  * Navegar na rede social interna  
+  O cliente poderá visualizar e interagir com as postagens dos restaurantes.
 ## Não Funcionais Igualmente para os dois
 * Funcionará tanto Web quanto Mobile
 * Utilizar React para Web
 * Utilizar React Native para Mobile
 * Utilizar API de cep para cadastros
-# Cronograma [WIP]
+# Cronograma
