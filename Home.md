@@ -50,7 +50,7 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
   * Gerenciamento de Reservas (Opcional)  
   O sistema permitirá que o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
   * Modelar Planta do Restaurante  
-  O sistema contará com uma tecnologia para criação de planta.
+  O sistema contará com uma tecnologia para modelagem de planta do estabelecimento.
   * Gerenciar postagens na rede social interna  
   O sistema permitirá cadastrar, editar e excluir postagens
 * Cliente
@@ -72,3 +72,19 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 * Utilizar React Native para Mobile
 * Utilizar API de cep para cadastros
 # Cronograma
+|                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Estudar Técnologias que serão utilizadas       | O   | O   | O   |     |     |     |     |     |     |     |
+| Criar layout do sistema                        |     | O   | O   | O   | O   |     |     |     |     |     |
+| Implementar Autenticação                       |     | O   | O   |     |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Restaurante              |     |     | O   | O   |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Clientes                 |     |     | O   | O   |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Pedidos                  |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver _CRUD_ de Mesas                    |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver _CRUD_ de Cardápio                 |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver _CRUD_ de Reserva                  |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver _CRUD_ de Postagens                |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver _Planner_                          |     |     |     |     |     | O   | O   | O   | O   |     |
+| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | O   | O   |     |     |
+| Desevolver Visualização de mesas em tempo real |     |     |     |     |     |     | O   | O   |     |     |
+| Desenvolver QR Code para mesas                 |     |     |     |     |     |     | O   | O   |     |     |
