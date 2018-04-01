@@ -89,7 +89,8 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 | Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | 🚧  | 🚧 | 🚧 |     |
 | Desenvolver _Planner_                          |     |     |     |     |     | 🚧 | 🚧  | 🚧 |🚧  |     |
 
-Legenda:
+Legenda:  
+  
 🚧 : Em andamento.  
 ✔️ : Concluído.  
 ⚠️ : Atrasado.  
