@@ -74,7 +74,7 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Estudar Técnologias que serão utilizadas       | ✔️ | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧 | 🚧  |     |     |     |     |     |     |     |
 | Criar layout do sistema                        |     | 🚧 | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
 | Implementar Autenticação                       |     | 🚧 | 🚧  |     |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
