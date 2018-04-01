@@ -74,17 +74,22 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Estudar Técnologias que serão utilizadas       | O   | O   | O   |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     | O   | O   | O   | O   |     |     |     |     |     |
-| Implementar Autenticação                       |     | O   | O   |     |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Restaurante              |     |     | O   | O   |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Clientes                 |     |     | O   | O   |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Pedidos                  |     |     |     | O   | O   |     |     |     |     |     |
-| Desenvolver _CRUD_ de Mesas                    |     |     |     | O   | O   |     |     |     |     |     |
-| Desenvolver _CRUD_ de Cardápio                 |     |     |     | O   | O   |     |     |     |     |     |
-| Desenvolver _CRUD_ de Reserva                  |     |     |     | O   | O   |     |     |     |     |     |
-| Desenvolver _CRUD_ de Postagens                |     |     |     | O   | O   |     |     |     |     |     |
-| Desenvolver QR Code para mesas                 |     |     |     |     |     | O   | O   |     |     |     |
-| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | O   | O   | O   |     |     |
-| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | O   | O   | O   |     |
-| Desenvolver _Planner_                          |     |     |     |     |     | O   | O   | O   | O   |     |
+| Estudar Técnologias que serão utilizadas       | ✔️ | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Criar layout do sistema                        |     | 🚧 | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
+| Implementar Autenticação                       |     | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Clientes                 |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Pedidos                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Desenvolver _CRUD_ de Mesas                    |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Desenvolver _CRUD_ de Cardápio                 |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Desenvolver _CRUD_ de Reserva                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Desenvolver _CRUD_ de Postagens                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧 | 🚧  |     |     |     |
+| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧 | 🚧  | 🚧 |     |     |
+| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | 🚧  | 🚧 | 🚧 |     |
+| Desenvolver _Planner_                          |     |     |     |     |     | 🚧 | 🚧  | 🚧 |🚧  |     |
+
+Legenda:
+🚧 : Em andamento.  
+✔️ : Concluído.  
+⚠️ : Atrasado.  
