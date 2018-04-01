@@ -29,9 +29,9 @@ Professor Mestre Angelo Gonçalves Luz
   
 <p align="justify">Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante, tendo assim acesso a rede social interna do sistema, podendo realizar postagens, criar promoções e divulgar seu restaurante.</p>
   
-<p align="justify">Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.</p>
+<p align="justify">Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um <i>QR Code</i> que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.</p>
   
-<p align="justify">Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.</p>
+<p align="justify">Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, <i>likes</i> e compartilhamento em redes sociais parceiras.</p>
 
 # Requisitos
 ### Funcionais
