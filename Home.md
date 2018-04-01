@@ -84,7 +84,7 @@ Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede soci
 | Desenvolver _CRUD_ de Cardápio                 |     |     |     | O   | O   |     |     |     |     |     |
 | Desenvolver _CRUD_ de Reserva                  |     |     |     | O   | O   |     |     |     |     |     |
 | Desenvolver _CRUD_ de Postagens                |     |     |     | O   | O   |     |     |     |     |     |
+| Desenvolver QR Code para mesas                 |     |     |     |     |     | O   | O   |     |     |     |
+| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | O   | O   | O   |     |     |
+| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | O   | O   | O   |     |
 | Desenvolver _Planner_                          |     |     |     |     |     | O   | O   | O   | O   |     |
-| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | O   | O   |     |     |
-| Desevolver Visualização de mesas em tempo real |     |     |     |     |     |     | O   | O   |     |     |
-| Desenvolver QR Code para mesas                 |     |     |     |     |     |     | O   | O   |     |     |
