@@ -20,18 +20,18 @@ Professor Mestre Angelo Gonçalves Luz
 ### Plataforma para gerenciamento de pedidos de restaurantes e lancherias.
 
 # Motivação/Justificativa
-Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.
+<p align="justify">Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.</p>
 
 # Objetivos
-O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  
+<p align="justify">O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  </p>
   
-O sistema conta com tecnologias onde o cliente pode se cadastrar, visualizar cardápio, reservar uma mesa, realizar o pedido, identificar quais mesas estão sendo ocupadas em tempo real através de uma tecnologia que mostra a planta do estabelecimento destacando as mesas ocupadas no momento da consulta, receber notificações sobre o pedido informando o estado de produção, o mesmo terá tanto acesso pelo aplicativo próprio do sistema quanto pelo sistema web que é responsivo a dispositivos móveis.  
+<p align="justify">O sistema conta com tecnologias onde o cliente pode se cadastrar, visualizar cardápio, reservar uma mesa, realizar o pedido, identificar quais mesas estão sendo ocupadas em tempo real através de uma tecnologia que mostra a planta do estabelecimento destacando as mesas ocupadas no momento da consulta, receber notificações sobre o pedido informando o estado de produção, o mesmo terá tanto acesso pelo aplicativo próprio do sistema quanto pelo sistema web que é responsivo a dispositivos móveis.  </p>
   
-Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante, tendo assim acesso a rede social interna do sistema, podendo realizar postagens, criar promoções e divulgar seu restaurante.
+<p align="justify">Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante, tendo assim acesso a rede social interna do sistema, podendo realizar postagens, criar promoções e divulgar seu restaurante.</p>
   
-Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.
+<p align="justify">Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um _QR Code_ que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.</p>
   
-Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.
+<p align="justify">Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, _likes_ e compartilhamento em redes sociais parceiras.</p>
 
 # Requisitos
 ### Funcionais
