@@ -33,7 +33,10 @@ Professor Mestre Angelo Gonçalves Luz
   
 <p align="justify">Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, <i>likes</i> e compartilhamento em redes sociais parceiras.</p>
 
-# Requisitos
+# Requisitos  
+
+As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.
+
 ### Funcionais
 
 * Restaurante
