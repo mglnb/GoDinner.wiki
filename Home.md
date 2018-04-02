@@ -5,7 +5,7 @@
 
 
 <a href="#">
-    <img src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png" alt="RealTaste Logo" title="RealTaste" align="right" height="110" />
+    <img src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png" alt="RealTaste Logo" title="RealTaste" align="right" height="80" />
 </a>
 
 RealTaste
