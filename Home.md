@@ -45,6 +45,7 @@ Nessa sessão serão abordados o objetivo geral e os específicos.
 * Escrever Relatório
 * Desenvolver Sistema
 * Desenvolver Testes
+* Implantar sistema em um servidor.
 
 # Requisitos  
 
@@ -104,6 +105,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 | Desenvolver _CRUD_ de Cardápio                 |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver _CRUD_ de Reserva                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver _CRUD_ de Postagens                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧 | 🚧  |     |     |     |
 | Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧 | 🚧  | 🚧  |     |     |
