@@ -81,7 +81,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
   * [RF13] Ocupar mesa.  
   O sistema irá permitir o cliente alterar o estado da mesa para ocupada.  
   * [RF14] Navegar na rede social interna.  
-  O sistema irá permitir o cliente visualizar e interagir com as postagens dos restaurantes.
+  O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes.
 ## Não Funcionais
 * [RNF01] Terá um sistema web responsivo.
 * [RNF02] Utilizar React para o Sistema Web.
