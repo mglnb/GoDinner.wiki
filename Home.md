@@ -89,7 +89,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 * [RNF04] Consumirá API do ViaCep para cadastros.  
   Durante o cadastro o endereço do cliente será preenchido automaticamente ao digitar o cep.
 * [RNF05] Terá integração com API do Facebook e Google+ para autenticação.  
-  Permitirá que o cliente se cadastre ou entre utilizando as credenciais do facebook e google.
+  Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google.
 
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
