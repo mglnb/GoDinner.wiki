@@ -43,6 +43,7 @@ Aqui será abordado o objetivo geral e específico.
 * Estudar WebGL
 * Escrever Relatório
 * Desenvolver Sistema
+* Desenvolver Testes
 
 # Requisitos  
 
