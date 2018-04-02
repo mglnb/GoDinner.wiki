@@ -64,7 +64,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
   O sistema irá permitir cadastrar, editar e excluir mesas.
   * [RF05] Gerenciamento de Cardápio.  
   O sistema irá permitir cadastrar, editar e excluir e ativar promoções no cardápio.
-  * [RF06] Gerenciamento de Reservas (Opcional).  
+  * [RF06] Gerenciamento de Reservas.  
   O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
   * [RF07] Modelar Planta do Restaurante.  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento que chamará _Planner_.
@@ -95,8 +95,8 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧 | 🚧  |     |     |     |     |     |     |     |
-| Modelar Diagrama ER                            |    | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Estudar Tecnologias que serão utilizadas       | ✔️   | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Modelar Diagrama ER                            |     | 🚧 | 🚧  |     |     |     |     |     |     |     |
 | Criar layout do sistema                        |     |    | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
 | Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Clientes                 |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
