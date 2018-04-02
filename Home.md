@@ -51,40 +51,40 @@ As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e obs
 ### Funcionais
 
 * Restaurante
-  * Gerenciamento de Restaurantes  
+  * [RF01] Gerenciamento de Restaurantes  
   O sistema permitirá cadastrar, editar e excluir restaurantes
-  * Gerenciamento de Clientes  
+  * [RF02] Gerenciamento de Clientes  
   O sistema permitirá a visualização de clientes  
-  * Gerenciamento de Pedidos  
+  * [RF03] Gerenciamento de Pedidos  
   O sistema permitirá cadastrar, editar e excluir pedidos
-  * Gerenciamento de Mesas  
+  * [RF04] Gerenciamento de Mesas  
   O sistema permitirá cadastrar, editar e excluir mesas
-  * Gerenciamento de Cardápio  
+  * [RF05] Gerenciamento de Cardápio  
   O sistema permitirá cadastrar, editar e excluir e ativar promoções no cardápio
-  * Gerenciamento de Reservas (Opcional)  
+  * [RF06] Gerenciamento de Reservas (Opcional)  
   O sistema permitirá que o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
-  * Modelar Planta do Restaurante  
+  * [RF07] Modelar Planta do Restaurante  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento.
-  * Gerenciar postagens na rede social interna  
+  * [RF08] Gerenciar postagens na rede social interna  
   O sistema permitirá cadastrar, editar e excluir postagens
 * Cliente
-  * Gerenciamento de Perfil  
+  * [RF09] Gerenciamento de Perfil  
   O cliente poderá se cadastrar, editar e excluir seu perfil  
-  * Gerenciamento de Pedidos  
+  * [RF10] Gerenciamento de Pedidos  
   O cliente poderá realizar pedidos, visualizar o andamento e cancelar.
-  * Verificar mesas ocupadas em tempo real  
+  * [RF11] Verificar mesas ocupadas em tempo real  
   O cliente poderá verificar quais mesas estão ocupadas através da planta
-  * Gerenciamento de Reservas  
+  * [RF12] Gerenciamento de Reservas  
   O cliente poderá reservar e cancelar sua reserva.    
-  * Ocupar mesa  
+  * [RF13] Ocupar mesa  
   O cliente poderá alterar o estado da mesa para ocupada.  
-  * Navegar na rede social interna  
+  * [RF14] Navegar na rede social interna  
   O cliente poderá visualizar e interagir com as postagens dos restaurantes.
 ## Não Funcionais Igualmente para os dois
-* Funcionará tanto Web quanto Mobile
-* Utilizar React para Web
-* Utilizar React Native para Mobile
-* Utilizar API de cep para cadastros
+* [RNF01] Funcionará tanto Web quanto Mobile
+* [RNF02] Utilizar React para o Sistema Web
+* [RNF03] Utilizar React Native para Mobile
+* [RNF04] Utilizar API de cep para cadastros
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
