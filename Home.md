@@ -16,11 +16,6 @@ Miguel Novack Boanova - miguelboanova@hotmail.com
 ## Orientador
 Professor Mestre Angelo Gonçalves Luz  
   
-***
-
-
-
-
 
 # Motivação/Justificativa
 <p align="justify">Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.</p>
