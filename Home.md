@@ -1,11 +1,6 @@
-<div align="center">
-   <img alt="Logo Senac" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
-</div>  
-
-
-
 <a href="#">
-    <img src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png" alt="RealTaste Logo" title="RealTaste" align="right" height="80" />
+    <img alt="Logo Senac" src="https://mglnb.github.io/RealTaste/wiki/SenacLogo.jpg">
+    <img src="https://mglnb.github.io/RealTaste/public/Logo-Final/2x/Logo-RPrancheta%201xhdpi.png" alt="RealTaste Logo" title="RealTaste" align="left" height="120" />
 </a>
 
 RealTaste
