@@ -93,8 +93,8 @@ As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e obs
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧 | 🚧  |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     | 🚧 | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
-| Implementar Autenticação                       |     | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Modelar Diagrama ER                            |    | 🚧 | 🚧  |     |     |     |     |     |     |     |
+| Criar layout do sistema                        |     |    | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
 | Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Clientes                 |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Pedidos                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
@@ -102,10 +102,11 @@ As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e obs
 | Desenvolver _CRUD_ de Cardápio                 |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver _CRUD_ de Reserva                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver _CRUD_ de Postagens                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧 | 🚧  |     |     |     |
-| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧 | 🚧  | 🚧 |     |     |
-| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |     | 🚧  | 🚧 | 🚧 |     |
-| Desenvolver _Planner_                          |     |     |     |     |     | 🚧 | 🚧  | 🚧 |🚧  |     |
+| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧 | 🚧  | 🚧  |     |     |
+| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |    | 🚧  | 🚧  | 🚧  |     |
+| Desenvolver _Planner_                          |     |     |     |     |     | 🚧 | 🚧  | 🚧  | 🚧  |     |
 
 Legenda:  
   
