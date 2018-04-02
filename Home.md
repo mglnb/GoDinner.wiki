@@ -41,6 +41,7 @@ Aqui será abordado o objetivo geral e específico.
 * Modelar Interface e Experiencia do Usuário.
 * Estudar WebSockets
 * Estudar WebGL
+* Estudar Sistemas Semelhantes
 * Escrever Relatório
 * Desenvolver Sistema
 * Desenvolver Testes
