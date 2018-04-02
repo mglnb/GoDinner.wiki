@@ -21,7 +21,7 @@ Professor Mestre Angelo Gonçalves Luz
 <p align="justify">Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.</p>
 
 # Objetivos
-Aqui será abordado o objetivo geral e específico.
+Nessa sessão serão abordados o objetivo geral e os específicos.
 ## Objetivo Geral
 <p align="justify">O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  </p>
   
