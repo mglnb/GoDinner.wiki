@@ -52,34 +52,34 @@ As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e obs
 
 * Restaurante
   * [RF01] Gerenciamento de Restaurantes.  
-  O sistema permitirá cadastrar, editar e excluir restaurantes.
+  O sistema irá permitir cadastrar, editar e excluir restaurantes.
   * [RF02] Gerenciamento de Clientes.  
-  O sistema permitirá a visualização de clientes.  
+  O sistema irá permitir a visualização de clientes.  
   * [RF03] Gerenciamento de Pedidos.  
-  O sistema permitirá cadastrar, editar e excluir pedidos.
+  O sistema irá permitir cadastrar, editar e excluir pedidos.
   * [RF04] Gerenciamento de Mesas.  
-  O sistema permitirá cadastrar, editar e excluir mesas.
+  O sistema irá permitir cadastrar, editar e excluir mesas.
   * [RF05] Gerenciamento de Cardápio.  
-  O sistema permitirá cadastrar, editar e excluir e ativar promoções no cardápio.
+  O sistema irá permitir cadastrar, editar e excluir e ativar promoções no cardápio.
   * [RF06] Gerenciamento de Reservas (Opcional).  
-  O sistema permitirá que o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
+  O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
   * [RF07] Modelar Planta do Restaurante.  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento que chamará _Planner_.
   * [RF08] Gerenciar postagens na rede social interna.  
   O sistema permitirá cadastrar, editar e excluir postagens.
 * Cliente
   * [RF09] Gerenciamento de Perfil.  
-  O cliente poderá se cadastrar, editar e excluir seu perfil.  
+  O sistema irá permitir o cliente se cadastrar, editar e excluir seu perfil.  
   * [RF10] Gerenciamento de Pedidos.  
-  O cliente poderá realizar pedidos, visualizar o andamento e cancelar.
+  O sistema irá permitir o cliente realizar pedidos, visualizar o andamento e cancelar.
   * [RF11] Verificar mesas ocupadas em tempo real.  
-  O cliente poderá verificar quais mesas estão ocupadas através da planta.
+  O sistema irá permitir o cliente verificar quais mesas estão ocupadas através da planta.
   * [RF12] Gerenciamento de Reservas.  
-  O cliente poderá reservar e cancelar sua reserva.    
+  O sistema irá permitir o cliente reservar e cancelar sua reserva.    
   * [RF13] Ocupar mesa.  
-  O cliente poderá alterar o estado da mesa para ocupada.  
+  O sistema irá permitir o cliente alterar o estado da mesa para ocupada.  
   * [RF14] Navegar na rede social interna.  
-  O cliente poderá visualizar e interagir com as postagens dos restaurantes.
+  O sistema irá permitir o cliente visualizar e interagir com as postagens dos restaurantes.
 ## Não Funcionais Igualmente para os dois
 * [RNF01] Terá um sistema web responsivo.
 * [RNF02] Utilizar React para o Sistema Web.
