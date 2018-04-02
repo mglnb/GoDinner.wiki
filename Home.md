@@ -51,40 +51,44 @@ As técnicas utilizadas para o levantamento de requisitos foram Brainstorm e obs
 ### Funcionais
 
 * Restaurante
-  * [RF01] Gerenciamento de Restaurantes  
-  O sistema permitirá cadastrar, editar e excluir restaurantes
-  * [RF02] Gerenciamento de Clientes  
-  O sistema permitirá a visualização de clientes  
-  * [RF03] Gerenciamento de Pedidos  
-  O sistema permitirá cadastrar, editar e excluir pedidos
-  * [RF04] Gerenciamento de Mesas  
-  O sistema permitirá cadastrar, editar e excluir mesas
-  * [RF05] Gerenciamento de Cardápio  
-  O sistema permitirá cadastrar, editar e excluir e ativar promoções no cardápio
-  * [RF06] Gerenciamento de Reservas (Opcional)  
+  * [RF01] Gerenciamento de Restaurantes.  
+  O sistema permitirá cadastrar, editar e excluir restaurantes.
+  * [RF02] Gerenciamento de Clientes.  
+  O sistema permitirá a visualização de clientes.  
+  * [RF03] Gerenciamento de Pedidos.  
+  O sistema permitirá cadastrar, editar e excluir pedidos.
+  * [RF04] Gerenciamento de Mesas.  
+  O sistema permitirá cadastrar, editar e excluir mesas.
+  * [RF05] Gerenciamento de Cardápio.  
+  O sistema permitirá cadastrar, editar e excluir e ativar promoções no cardápio.
+  * [RF06] Gerenciamento de Reservas (Opcional).  
   O sistema permitirá que o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
-  * [RF07] Modelar Planta do Restaurante  
-  O sistema contará com uma tecnologia para modelagem de planta do estabelecimento.
-  * [RF08] Gerenciar postagens na rede social interna  
-  O sistema permitirá cadastrar, editar e excluir postagens
+  * [RF07] Modelar Planta do Restaurante.  
+  O sistema contará com uma tecnologia para modelagem de planta do estabelecimento que chamará _Planner_.
+  * [RF08] Gerenciar postagens na rede social interna.  
+  O sistema permitirá cadastrar, editar e excluir postagens.
 * Cliente
-  * [RF09] Gerenciamento de Perfil  
-  O cliente poderá se cadastrar, editar e excluir seu perfil  
-  * [RF10] Gerenciamento de Pedidos  
+  * [RF09] Gerenciamento de Perfil.  
+  O cliente poderá se cadastrar, editar e excluir seu perfil.  
+  * [RF10] Gerenciamento de Pedidos.  
   O cliente poderá realizar pedidos, visualizar o andamento e cancelar.
-  * [RF11] Verificar mesas ocupadas em tempo real  
-  O cliente poderá verificar quais mesas estão ocupadas através da planta
-  * [RF12] Gerenciamento de Reservas  
+  * [RF11] Verificar mesas ocupadas em tempo real.  
+  O cliente poderá verificar quais mesas estão ocupadas através da planta.
+  * [RF12] Gerenciamento de Reservas.  
   O cliente poderá reservar e cancelar sua reserva.    
-  * [RF13] Ocupar mesa  
+  * [RF13] Ocupar mesa.  
   O cliente poderá alterar o estado da mesa para ocupada.  
-  * [RF14] Navegar na rede social interna  
+  * [RF14] Navegar na rede social interna.  
   O cliente poderá visualizar e interagir com as postagens dos restaurantes.
 ## Não Funcionais Igualmente para os dois
-* [RNF01] Funcionará tanto Web quanto Mobile
-* [RNF02] Utilizar React para o Sistema Web
-* [RNF03] Utilizar React Native para Mobile
-* [RNF04] Utilizar API de cep para cadastros
+* [RNF01] Terá um sistema web responsivo.
+* [RNF02] Utilizar React para o Sistema Web.
+* [RNF03] Utilizar React Native para Mobile.
+* [RNF04] Consumirá API do ViaCep para cadastros.  
+  Durante o cadastro o endereço do cliente será preenchido automaticamente ao digitar o cep.
+* [RNF05] Terá integração com API do Facebook e Google+ para autenticação.  
+  Permitirá que o cliente se cadastre ou entre utilizando as credenciais do facebook e google.
+
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
