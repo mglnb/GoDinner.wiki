@@ -90,14 +90,14 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 | Levantar Requisitos                            | ✔️ | 🚧  |     |     |     |     |     |     |     |     |
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
-| Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Clientes                 |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Pedidos                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
-| Desenvolver _CRUD_ de Mesas                    |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
-| Desenvolver _CRUD_ de Cardápio                 |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
-| Desenvolver _CRUD_ de Reserva                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
-| Desenvolver _CRUD_ de Postagens                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
+| Criar layout do sistema                        |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     | |
+| Desenvolver _CRUD_ de Restaurante              |     | 🚧  | 🚧 |     |     |     |     |     |     |   |
+| Desenvolver _CRUD_ de Clientes                 |     | 🚧  | 🚧 |     |     |     |     |     |     |  | 
+| Desenvolver _CRUD_ de Pedidos                  |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
+| Desenvolver _CRUD_ de Mesas                    |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
+| Desenvolver _CRUD_ de Cardápio                 |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
+| Desenvolver _CRUD_ de Reserva                  |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
+| Desenvolver _CRUD_ de Postagens                |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧 | 🚧  |     |     |     |
