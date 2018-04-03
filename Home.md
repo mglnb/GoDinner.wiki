@@ -18,7 +18,10 @@ Professor Mestre Angelo Gonçalves Luz
   
 
 # Motivação/Justificativa
-<p align="justify">Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.</p>
+<p align="justify">
+O setor gastronômico esteve em constante crescimento esses últimos anos. O hábito de se alimentar fora do lar tem sido cada vez mais incorporado ao dia a dia de brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes.
+Segundo ao blog Gestao De Restaurantes, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas, e varias outras necessidades, surgiu o projeto RealTaste que irá conter todas essas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
+</p>
 
 # Objetivos
 Nessa seção serão abordados o objetivo geral e os específicos.
