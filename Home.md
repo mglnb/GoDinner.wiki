@@ -23,17 +23,7 @@ Professor Mestre Angelo Gonçalves Luz
 # Objetivos
 Nessa seção serão abordados o objetivo geral e os específicos.
 ## Objetivo Geral
-<p align="justify">O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  </p>
-  
-
-<p align="justify">O sistema conta com tecnologias onde o cliente pode se cadastrar, visualizar cardápio, reservar uma mesa, realizar o pedido, identificar quais mesas estão sendo ocupadas em tempo real através de uma tecnologia que mostra a planta do estabelecimento destacando as mesas ocupadas no momento da consulta, receber notificações sobre o pedido informando o estado de produção, o mesmo terá tanto acesso pelo aplicativo próprio do sistema quanto pelo sistema web que é responsivo a dispositivos móveis.  </p>
-  
-<p align="justify">Já para o restaurante, o sistema contará com a possibilidade de cadastrar seu restaurante, tendo assim acesso a rede social interna do sistema, podendo realizar postagens, criar promoções e divulgar seu restaurante.</p>
-  
-<p align="justify">Poderá também, cadastrar pedidos e cardápio, acompanhar em tempo real as mesas e seus pedidos, receber notificação de pedidos em tempo real, poderá reservar e desocupar mesas através de um <i>QR Code</i> que estará disponível nas mesas, no momento que algum cliente realizar um pedido, automaticamente virará cliente daquele restaurante.</p>
-  
-<p align="justify">Em ambos os casos tanto o cliente quanto o restaurante terão acesso a rede social interna, mas apenas o restaurante poderá fazer postagens, os clientes poderão interagir com tais postagens através de comentários, <i>likes</i> e compartilhamento em redes sociais parceiras.</p>
-
+<p align="justify">O Objetivo geral do projeto é desenvolver um sistema para simplificar tarefas cotidianas do restaurante, onde o mesmo poderá administrar pedidos, divulgar seu espaço e gerenciar a quantidade de pessoas no estabelecimento, e também um lugar para o cliente receber essas informações, e poder interagir com elas. </p>
 
 ## Objetivos Específicos
 * Adquirir conhecimento das tecnologias utilizadas no projeto
@@ -94,9 +84,10 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Estudar Tecnologias que serão utilizadas       | ✔️   | 🚧 | 🚧  |     |     |     |     |     |     |     |
-| Modelar Diagrama ER                            |     | 🚧 | 🚧  |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     |    | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
+| Levantar Requisitos                            | ✔️ | 🚧  |     |     |     |     |     |     |     |     |
+| Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
+| Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
+| Criar layout do sistema                        |     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |
 | Desenvolver _CRUD_ de Restaurante              |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Clientes                 |     |     | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Pedidos                  |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
