@@ -21,7 +21,7 @@ Professor Mestre Angelo Gonçalves Luz
 <p align="justify">Hoje em dia é normal chegar em um restaurante, e ter que ficar esperando para que desocupe uma mesa, ou então saímos de casa pensando em ir em algum estabelecimento que não esteja muito cheio. Chegando no restaurante, se faz o pedido, o mesmo começa a demorar e já se quer saber qual o andamento do mesmo. Visando estas dificuldades, ter um software que teria todas essas informações em tempo real, tanto através de um aplicativo quanto em um sistema web.</p>
 
 # Objetivos
-Nessa sessão serão abordados o objetivo geral e os específicos.
+Nessa seção serão abordados o objetivo geral e os específicos.
 ## Objetivo Geral
 <p align="justify">O sistema tem como objetivo facilitar a vida do cliente visando as dificuldades que o mesmo tem ao realizar pedidos.  </p>
   
@@ -42,7 +42,6 @@ Nessa sessão serão abordados o objetivo geral e os específicos.
 * Estudar WebSockets
 * Estudar WebGL
 * Estudar Sistemas Semelhantes
-* Escrever Relatório
 * Desenvolver Sistema
 * Desenvolver Testes
 * Implantar sistema em um servidor.
@@ -84,7 +83,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
   * [RF14] Navegar na rede social interna.  
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes.
 ## Não Funcionais
-* [RNF01] Terá um sistema web responsivo.
+* [RNF01] Será um sistema web responsivo.
 * [RNF02] Utilizar React para o Sistema Web.
 * [RNF03] Utilizar React Native para Mobile.
 * [RNF04] Consumirá API do ViaCep para cadastros.  
