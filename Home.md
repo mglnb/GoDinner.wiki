@@ -19,8 +19,7 @@ Professor Mestre Angelo Gonçalves Luz
 
 # Motivação/Justificativa
 <p align="justify">
-O setor gastronômico esteve em constante crescimento esses últimos anos. O hábito de se alimentar fora do lar tem sido cada vez mais incorporado ao dia a dia de brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes.
-Segundo o blog Gestao De Restaurantes, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas, e varias outras necessidades, surgiu o projeto RealTaste que irá conter todas essas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
+O setor gastronômico esteve em constante crescimento nestes últimos anos. O hábito de se alimentar fora tem sido cada vez mais incorporado ao dia a dia dos brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes. Segundo ao blog “Gestao De Restaurantes”, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas reclamações, e varias outras necessidades, surgiu o projeto RealTaste que irá conter estas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
 </p>
 
 # Objetivos
