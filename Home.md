@@ -96,7 +96,7 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
+| Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolver _CRUD_ de Restaurante              |     | 🚧  | 🚧 |     |     |     |     |     |     |      |
 | Desenvolver _CRUD_ de Clientes                 |     | 🚧  | 🚧 |     |     |     |     |     |     |      | 
 | Desenvolver _CRUD_ de Pedidos                  |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
