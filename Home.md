@@ -97,13 +97,7 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 | Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Restaurante              |     | 🚧  | 🚧 |     |     |     |     |     |     |      |
-| Desenvolver _CRUD_ de Clientes                 |     | 🚧  | 🚧 |     |     |     |     |     |     |      | 
-| Desenvolver _CRUD_ de Pedidos                  |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Mesas                    |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Cardápio                 |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Reserva                  |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
-| Desenvolver _CRUD_ de Postagens                |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
+| Desenvolvimento da API                         |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
