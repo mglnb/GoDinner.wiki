@@ -35,7 +35,10 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 * Estudar WebSockets
 * Estudar WebGL
 * Estudar Sistemas Semelhantes
-* Desenvolver Sistema
+* Desenvolver API
+* Desenvolver Sistema Web
+* Desenvolver Aplicativo para Restaurante
+* Desenvolver Aplicativo para Cliente
 * Desenvolver Testes
 * Implantar sistema em um servidor.
 
@@ -59,7 +62,7 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
   * [RF06] Gerenciamento de Reservas.  
   O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas.
   * [RF07] Modelar Planta do Restaurante.  
-  O sistema contará com uma tecnologia para modelagem de planta do estabelecimento que chamará _Planner_.
+  O sistema contará com uma tecnologia para modelagem de planta do estabelecimento feito em WebGL que chamará _Planner_.
   * [RF08] Gerenciar postagens na rede social interna.  
   O sistema permitirá cadastrar, editar e excluir postagens.
 * Cliente
@@ -89,21 +92,23 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Levantar Requisitos                            | ✔️ | 🚧  |     |     |     |     |     |     |     |     |
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
+| Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Criar layout do sistema                        |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     | |
-| Desenvolver _CRUD_ de Restaurante              |     | 🚧  | 🚧 |     |     |     |     |     |     |   |
-| Desenvolver _CRUD_ de Clientes                 |     | 🚧  | 🚧 |     |     |     |     |     |     |  | 
-| Desenvolver _CRUD_ de Pedidos                  |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
-| Desenvolver _CRUD_ de Mesas                    |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
-| Desenvolver _CRUD_ de Cardápio                 |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
-| Desenvolver _CRUD_ de Reserva                  |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
-| Desenvolver _CRUD_ de Postagens                |     |     | 🚧 | 🚧  |     |     |     |     |     |  |
+| Criar layout do sistema                        |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Restaurante              |     | 🚧  | 🚧 |     |     |     |     |     |     |      |
+| Desenvolver _CRUD_ de Clientes                 |     | 🚧  | 🚧 |     |     |     |     |     |     |      | 
+| Desenvolver _CRUD_ de Pedidos                  |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Mesas                    |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Cardápio                 |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Reserva                  |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
+| Desenvolver _CRUD_ de Postagens                |     |     | 🚧 | 🚧  |     |     |     |     |     |     |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
-| Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧 | 🚧  |     |     |     |
-| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧 | 🚧  | 🚧  |     |     |
-| Desenvolver Telas para o Aplicativo            |     |     |     |     |     |    | 🚧  | 🚧  | 🚧  |     |
-| Desenvolver _Planner_                          |     |     |     |     |     | 🚧 | 🚧  | 🚧  | 🚧  |     |
+| Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
+| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
+| Desenvolver Aplicativo Restaurante             |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |
+| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  |     |
+| Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
 
 Legenda:  
   
