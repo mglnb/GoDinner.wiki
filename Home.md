@@ -49,34 +49,34 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 ### Funcionais
 
 #### Restaurante
-  **[RF01] Gerenciamento de Restaurantes**  
+  [RF01] Gerenciamento de Restaurantes  
   O sistema irá permitir cadastrar, editar e excluir o seu restaurante  
-  **[RF02] Gerenciamento de Clientes**  
+  [RF02] Gerenciamento de Clientes  
   O sistema irá permitir a visualização de clientes    
-  **[RF03] Gerenciamento de Pedidos**   
+  [RF03] Gerenciamento de Pedidos   
   O sistema irá permitir cadastrar, editar e excluir pedidos  
-  **[RF04] Gerenciamento de Mesas**  
+  [RF04] Gerenciamento de Mesas  
   O sistema irá permitir cadastrar, editar e excluir mesas  
-  **[RF05] Gerenciamento de Cardápio**    
+  [RF05] Gerenciamento de Cardápio    
   O sistema irá permitir cadastrar, editar e excluir e ativar promoções no cardápio  
-  **[RF06] Gerenciamento de Reservas**  
+  [RF06] Gerenciamento de Reservas  
   O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas  
-  **[RF07] Modelar Planta do Restaurante**  
+  [RF07] Modelar Planta do Restaurante  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento feito em WebGL que chamará _Planner_  
-  **[RF08] Gerenciar postagens na rede social interna**  
+  [RF08] Gerenciar postagens na rede social interna  
   O sistema permitirá cadastrar, editar e excluir postagens  
 #### Cliente  
-  **[RF09] Gerenciamento de Perfil**  
+  [RF09] Gerenciamento de Perfil  
   O sistema irá permitir o cliente se cadastrar, editar e excluir seu perfil   
-  **[RF10] Gerenciamento de Pedidos**  
+  [RF10] Gerenciamento de Pedidos  
   O sistema irá permitir o cliente realizar pedidos, visualizar o andamento e cancelar   
-  **[RF11] Verificar mesas ocupadas em tempo real**  
+  [RF11] Verificar mesas ocupadas em tempo real  
   O sistema irá permitir o cliente verificar quais mesas estão ocupadas através da planta  
-  **[RF12] Gerenciamento de Reservas**  
+  [RF12] Gerenciamento de Reservas  
   O sistema irá permitir o cliente reservar e cancelar sua reserva      
-  **[RF13] Ocupar mesa**  
+  [RF13] Ocupar mesa  
   O sistema irá permitir o cliente alterar o estado da mesa para ocupada    
-  **[RF14] Navegar na rede social interna**
+  [RF14] Navegar na rede social interna
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
   
 
