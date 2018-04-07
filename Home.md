@@ -28,18 +28,18 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 <p align="justify">O Objetivo geral do projeto é desenvolver um sistema para simplificar tarefas cotidianas do restaurante, onde o mesmo poderá administrar pedidos, divulgar seu espaço e gerenciar a quantidade de pessoas no estabelecimento, e também um lugar para o cliente receber essas informações, e poder interagir com elas. </p>
 
 ## Objetivos Específicos
+* Levantar Requisitos
 * Adquirir conhecimento das tecnologias utilizadas no projeto
+* Estudar Sistemas Semelhantes
 * Modelar Diagrama ER
 * Modelar Interface e Experiencia do Usuário
-* Estudar WebSockets
-* Estudar WebGL
-* Estudar Sistemas Semelhantes
 * Desenvolver API
 * Desenvolver Controle de Acesso
 * Desenvolver Sistema Web
+* Desenvolver Comunicação em tempo real para as mesas.
+* Desenvolver _Planner_
 * Desenvolver Aplicativo para Restaurante
 * Desenvolver Aplicativo para Cliente
-* Desenvolver Testes
 * Implantar sistema em um servidor
 
 # Requisitos  
