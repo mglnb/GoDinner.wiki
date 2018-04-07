@@ -45,7 +45,7 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 # Requisitos  
 
 <p align="justify">
-As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.
+As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i> e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.
 </p>
   
 ### Funcionais
