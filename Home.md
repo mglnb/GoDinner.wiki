@@ -37,7 +37,7 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 * Desenvolver Controle de Acesso
 * Desenvolver Sistema Web
 * Desenvolver Comunicação em tempo real para as mesas.
-* Desenvolver _Planner_
+* Desenvolver ferramenta de modelar plantas (_Planner_)
 * Desenvolver Aplicativo para Restaurante
 * Desenvolver Aplicativo para Cliente
 * Implantar sistema em um servidor
