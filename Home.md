@@ -19,7 +19,7 @@ Professor Mestre Angelo Gonçalves Luz
 
 # Motivação/Justificativa
 <p align="justify">
-O setor gastronômico esteve em constante crescimento nestes últimos anos. O hábito de se alimentar fora tem sido cada vez mais incorporado ao dia a dia dos brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes. Segundo ao blog “Gestao De Restaurantes”, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas reclamações, e varias outras necessidades, surgiu o projeto RealTaste que irá conter estas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
+O setor gastronômico esteve em constante crescimento nestes últimos anos. O hábito de se alimentar fora tem sido cada vez mais incorporado ao dia a dia dos brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes. Segundo ao blog “Gestão De Restaurantes”, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas reclamações, e varias outras necessidades, surgiu o projeto RealTaste que irá conter estas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
 </p>
 
 # Objetivos
@@ -30,21 +30,24 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 ## Objetivos Específicos
 * Adquirir conhecimento das tecnologias utilizadas no projeto
 * Modelar Diagrama ER
-* Modelar Interface e Experiencia do Usuário.
+* Modelar Interface e Experiencia do Usuário
 * Estudar WebSockets
 * Estudar WebGL
 * Estudar Sistemas Semelhantes
 * Desenvolver API
+* Desenvolver Controle de Acesso
 * Desenvolver Sistema Web
 * Desenvolver Aplicativo para Restaurante
 * Desenvolver Aplicativo para Cliente
 * Desenvolver Testes
-* Implantar sistema em um servidor.
+* Implantar sistema em um servidor
 
 # Requisitos  
 
+<p align="justify">
 As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.
-
+</p>
+  
 ### Funcionais
 
 #### Restaurante
@@ -78,6 +81,19 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
   [RF14] Navegar na rede social interna
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
   
+#### Administrador
+  [RF15] Gerenciamento de Restaurantes  
+  O sistema permitirá que o administrador possa visualizar todos os restaurantes cadastrados e suas informações  
+  [RF16] Gerenciamento de Clientes  
+  O sistema permitirá que o administrador possa visualizar todos os clientes cadastrados e suas informações  
+  [RF17] Relatório de Restaurantes  
+  O sistema terá geração de relatórios com informações dos restaurantes cadastrados, podendo ter filtros que separe por cidade, reputação ou quantidade de clientes.  
+  [RF18] Relatório de Clientes  
+  O sistema terá geração de relatórios com informações dos clientes cadastrados.  
+  [RF19] Modelar Planta de Restaurante  
+  O sistema permitirá que o administrador faça a modelagem para o restaurante, caso o mesmo queira.  
+
+
 
 ## Não Funcionais
 [RNF01] Será um sistema web responsivo.  
@@ -89,6 +105,7 @@ Durante o cadastro o endereço do cliente será preenchido automaticamente ao di
 Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google.  
 [RNF06] Somente o restaurante poderá gerenciar suas próprias postagens.  
 
+
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -99,11 +116,11 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 | Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
 | Desenvolvimento da API                         |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
-| Implementar Autenticação                       |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
+| Desenvolver controle de acesso                 |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
-| Desevolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
+| Desenvolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
 | Desenvolver Aplicativo Restaurante             |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |
-| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  |     |
+| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
 | Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
 
 Legenda:  
