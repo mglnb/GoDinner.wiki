@@ -105,10 +105,10 @@ As técnicas utilizadas para o levantamento de requisitos foram _brainstorm_ e o
 [RNF03] Utilizar React Native para Mobile.  
 [RNF04] Consumirá API do ViaCep para cadastros.   
 Durante o cadastro o endereço do cliente será preenchido automaticamente ao digitar o cep.  
-[RNF05] Terá integração com API do Facebook e Google+ para autenticação.   
-Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google.  
-[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens.  
-
+[RNF05] Terá integração com API do Facebook e Google+ para autenticação   
+Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google  
+[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens  
+[RNF07] Utilizar WebSocket para comunicação em tempo real  
 
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
@@ -122,10 +122,11 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
-| Desenvolver Visualização de mesas em tempo real |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
+| Desenvolver comunicação em tempo real para o estado das mesas |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
 | Desenvolver Aplicativo Restaurante             |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |
-| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
 | Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
+| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
+
 
 Legenda:  
   
