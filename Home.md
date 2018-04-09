@@ -117,8 +117,9 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  | 🚧 |     |     |     |     |     |     |
+| Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Desenvolvimento da API                         |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
