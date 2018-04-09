@@ -51,64 +51,64 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
 ### Funcionais
 
 #### Restaurante
-  [RF01] Gerenciamento de Restaurantes  
+  **[RF01] Gerenciamento de Restaurantes**  
   O sistema irá permitir cadastrar, editar e excluir o seu restaurante  
-  [RF02] Gerenciamento de Clientes  
+  **[RF02] Gerenciamento de Clientes**  
   O sistema irá permitir a visualização de clientes    
-  [RF03] Gerenciamento de Pedidos   
+  **[RF03] Gerenciamento de Pedidos**   
   O sistema irá permitir cadastrar, editar e excluir pedidos  
-  [RF04] Gerenciamento de Mesas  
+  **[RF04] Gerenciamento de Mesas**  
   O sistema irá permitir cadastrar, editar e excluir mesas  
-  [RF05] Gerenciamento de Cardápio    
+  **[RF05] Gerenciamento de Cardápio**    
   O sistema irá permitir cadastrar, editar e excluir e ativar promoções no cardápio  
-  [RF06] Gerenciamento de Reservas  
+  **[RF06] Gerenciamento de Reservas**  
   O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas  
-  [RF07] Modelar Planta do Restaurante  
+  **[RF07] Modelar Planta do Restaurante**  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento feito em WebGL que chamará _Planner_  
-  [RF08] Gerenciar postagens na rede social interna  
+  **[RF08] Gerenciar postagens na rede social interna**  
   O sistema permitirá cadastrar, editar e excluir postagens  
 #### Cliente  
-  [RF09] Gerenciamento de Perfil  
+  **[RF09] Gerenciamento de Perfil**  
   O sistema irá permitir o cliente se cadastrar, editar e excluir seu perfil   
-  [RF10] Gerenciamento de Pedidos  
+  **[RF10] Gerenciamento de Pedidos**  
   O sistema irá permitir o cliente realizar pedidos, visualizar o andamento e cancelar   
-  [RF11] Verificar mesas ocupadas em tempo real  
+  **[RF11] Verificar mesas ocupadas em tempo real**  
   O sistema irá permitir o cliente verificar quais mesas estão ocupadas através da planta  
-  [RF12] Gerenciamento de Reservas  
+  **[RF12] Gerenciamento de Reservas**  
   O sistema irá permitir o cliente reservar e cancelar sua reserva      
-  [RF13] Ocupar mesa  
+  **[RF13] Ocupar mesa**  
   O sistema irá permitir o cliente alterar o estado da mesa para ocupada    
-  [RF14] Navegar na rede social interna  
+  **[RF14] Navegar na rede social interna**  
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
-  [RF15] Avaliar Restaurante  
+  **[RF15] Avaliar Restaurante**  
   O sistema irá permitir o cliente avaliar o restaurante.  
-  [RF16] Avaliar prato do cardápio  
+  **[RF16] Avaliar prato do cardápio**  
   O sistema irá permitir o cliente avaliar o item que foi pedido  
   
 #### Administrador
-  [RF17] Gerenciamento de Restaurantes  
+  **[RF17] Gerenciamento de Restaurantes**  
   O sistema permitirá que o administrador possa visualizar todos os restaurantes cadastrados e suas informações  
-  [RF18] Gerenciamento de Clientes  
+  **[RF18] Gerenciamento de Clientes**  
   O sistema permitirá que o administrador possa visualizar todos os clientes cadastrados e suas informações  
-  [RF19] Relatório de Restaurantes  
+  **[RF19] Relatório de Restaurantes**  
   O sistema terá geração de relatórios com informações dos restaurantes cadastrados, podendo ter filtros que separe por cidade, reputação ou quantidade de clientes.  
-  [RF20] Relatório de Clientes  
+  **[RF20] Relatório de Clientes**  
   O sistema terá geração de relatórios com informações dos clientes cadastrados.  
-  [RF21] Modelar Planta de Restaurante  
+  **[RF21] Modelar Planta de Restaurante**  
   O sistema permitirá que o administrador faça a modelagem para o restaurante, caso o mesmo queira.  
 
 
 
 ## Não Funcionais
-[RNF01] Será um sistema web responsivo.  
-[RNF02] Utilizar React para o Sistema Web.  
-[RNF03] Utilizar React Native para Mobile.  
-[RNF04] Consumirá API do ViaCep para cadastros.   
-Durante o cadastro o endereço do cliente será preenchido automaticamente ao digitar o cep.  
-[RNF05] Terá integração com API do Facebook e Google+ para autenticação   
+**[RNF01] Será um sistema web responsivo**  
+**[RNF02] Utilizar React para o Sistema Web**  
+**[RNF03] Utilizar React Native para Mobile**  
+**[RNF04] Consumirá API do ViaCep para cadastros**   
+Durante o cadastro o endereço do cliente será preenchido automaticamente ao digitar o cep  
+**[RNF05] Terá integração com API do Facebook e Google+ para autenticação**   
 Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google  
-[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens  
-[RNF07] Utilizar WebSocket para comunicação em tempo real  
+**[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens**  
+**[RNF07] Utilizar WebSocket para comunicação em tempo real**  
 
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
