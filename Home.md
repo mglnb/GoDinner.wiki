@@ -78,12 +78,12 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
   O sistema irá permitir o cliente reservar e cancelar sua reserva      
   [RF13] Ocupar mesa  
   O sistema irá permitir o cliente alterar o estado da mesa para ocupada    
-  [RF14] Navegar na rede social interna
+  [RF14] Navegar na rede social interna  
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
-  [RF15] Avaliar Restaurante
-  O sistema irá permitir o cliente avaliar o restaurante.
-  [RF16] Avaliar prato do cardápio
-  O sistema irá permitir o cliente avaliar o item que foi pedido
+  [RF15] Avaliar Restaurante  
+  O sistema irá permitir o cliente avaliar o restaurante.  
+  [RF16] Avaliar prato do cardápio  
+  O sistema irá permitir o cliente avaliar o item que foi pedido  
   
 #### Administrador
   [RF17] Gerenciamento de Restaurantes  
