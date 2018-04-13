@@ -82,19 +82,17 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
   **[RF15] Avaliar Restaurante**  
   O sistema irá permitir o cliente avaliar o restaurante.  
-  **[RF16] Avaliar prato do cardápio**  
-  O sistema irá permitir o cliente avaliar o item que foi pedido  
   
 #### Administrador
-  **[RF17] Gerenciamento de Restaurantes**  
+  **[RF16] Gerenciamento de Restaurantes**  
   O sistema permitirá que o administrador possa visualizar todos os restaurantes cadastrados e suas informações  
-  **[RF18] Gerenciamento de Clientes**  
+  **[RF17] Gerenciamento de Clientes**  
   O sistema permitirá que o administrador possa visualizar todos os clientes cadastrados e suas informações  
-  **[RF19] Relatório de Restaurantes**  
+  **[RF18] Relatório de Restaurantes**  
   O sistema terá geração de relatórios com informações dos restaurantes cadastrados, podendo ter filtros que separe por cidade, reputação ou quantidade de clientes.  
-  **[RF20] Relatório de Clientes**  
+  **[RF19] Relatório de Clientes**  
   O sistema terá geração de relatórios com informações dos clientes cadastrados.  
-  **[RF21] Modelar Planta de Restaurante**  
+  **[RF20] Modelar Planta de Restaurante**  
   O sistema permitirá que o administrador faça a modelagem para o restaurante, caso o mesmo queira.  
 
 
