@@ -111,7 +111,7 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Levantar Requisitos                            | ✔️ | 🚧  |     |     |     |     |     |     |     |     |
+| Levantar Requisitos                            | ✔️ | ✔️  |     |     |     |     |     |     |     |     |
 | Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
