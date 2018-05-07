@@ -108,13 +108,13 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Levantar Requisitos                            | ✔️ | ✔️  |     |     |     |     |     |     |     |     |
-| Estudar Tecnologias que serão utilizadas       | ✔️ | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Estudar Sistemas semelhantes                   |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Modelar Diagrama ER                            |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Modelar Interface e Experiencia de Usuário     |     | 🚧  | 🚧  |     |     |     |     |     |     |     |
-| Desenvolvimento da API                         |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
-| Desenvolvimento do Sistema Web                 |     | 🚧  | 🚧 |  🚧   |     |     |     |     |     |      |
+| Levantar Requisitos                            | ✔️  | ✔️  |     |     |     |     |     |     |     |     |
+| Estudar Tecnologias que serão utilizadas       | ✔️  | ✔️  | ✔️  |     |     |     |     |     |     |     |
+| Estudar Sistemas semelhantes                   |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
+| Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
+| Modelar Interface e Experiencia de Usuário     |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
+| Desenvolvimento da API                         |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
