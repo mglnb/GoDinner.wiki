@@ -25,6 +25,7 @@ Nessa seção serão abordados o objetivo geral e os específicos.
 <p align="justify">O Objetivo geral do projeto é desenvolver um sistema para simplificar tarefas cotidianas do restaurante, onde o mesmo poderá administrar pedidos, divulgar seu espaço e gerenciar a quantidade de pessoas no estabelecimento, e também um lugar para o cliente receber essas informações, e poder interagir com elas. </p>
 
 ## Objetivos Específicos
+A seguir será listado os objetivos específicos do sistema.
 * Levantar Requisitos
 * Adquirir conhecimento das tecnologias utilizadas no projeto
 * Estudar Sistemas Semelhantes
@@ -46,7 +47,7 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
 </p>
   
 ### Funcionais
-
+A seguir será listado os requisitos funcionais do sistema separados por restaurante, cliente a administrador
 #### Restaurante
   **[RF01] Gerenciamento de Restaurantes**  
   O sistema irá permitir cadastrar, editar e excluir o seu restaurante  
@@ -95,6 +96,8 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
 
 
 ## Não Funcionais
+A seguir será listado os requisitos não funcionais do sistema.  
+  
 **[RNF01] Será um sistema web responsivo**  
 **[RNF02] Utilizar React para o Sistema Web**  
 **[RNF03] Utilizar React Native para Mobile**  
@@ -116,8 +119,8 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Levantar Requisitos                            | ✔️  | ✔️  |     |     |     |     |     |     |     |     |
-| Estudar Tecnologias que serão utilizadas       | ✔️  | ✔️  | ✔️  |     |     |     |     |     |     |     |
+| **Levantar Requisitos**                        | ✔️  | ✔️  |     |     |     |     |     |     |     |     |
+| **Estudar Tecnologias que serão utilizadas**   | ✔️  | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Modelar Interface e Experiencia de Usuário     |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
