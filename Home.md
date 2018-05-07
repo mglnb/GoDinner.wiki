@@ -105,6 +105,14 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 **[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens**  
 **[RNF07] Utilizar WebSocket para comunicação em tempo real**  
 
+# Diagrama Entidade-Relacionamento
+ A seguir será demonstrado o diagrama entidade-relacionamento do sistema.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" alt="Diagrama ER"/>
+</div>
+
+
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
