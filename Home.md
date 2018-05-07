@@ -115,6 +115,14 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
   <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" alt="Diagrama ER"/>
 </div>
 
+# Diagrama Casos de Uso
+A seguir será demonstrado o diagrama de casos de uso do sistema  
+
+
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/DiagramaCasoDeUso.jpg" alt="Diagrama de Casos de uso"/>
+</div>
 
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
