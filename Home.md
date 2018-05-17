@@ -108,6 +108,32 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 **[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens**  
 **[RNF07] Utilizar WebSocket para comunicação em tempo real**  
 
+# Tecnologias
+**Front-end**  
+* [ReactJS](https://reactjs.org/)
+  * [Styled Components (CSS-in-JS)](https://www.styled-components.com/)
+  * [Apollo](https://www.apollographql.com/)
+  * [GraphQL](http://graphql.org/)
+  * [Semantic UI](https://react.semantic-ui.com/)
+* [Javascript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+  * [WebGL](https://developer.mozilla.org/pt-BR/docs/Web/API/WebGL_API)
+  * [Socket.IO](https://socket.io/)
+  * [Webpack](https://webpack.js.org/)
+  * [Firebase](https://firebase.google.com/)
+
+**Back-end**  
+* [PHP](https://secure.php.net/manual/pt_BR/intro-whatis.php)
+  * [Laravel](https://laravel.com/)
+  * [Voyager](https://laravelvoyager.com/)
+  * [Passport](https://laravel.com/docs/5.6/passport)
+  * [Echo (Socket)](https://laravel.com/docs/5.6/broadcasting)
+  * [GraphQL](http://graphql.org/)
+* [MySQL](https://www.mysql.com/)
+
+**Hospedagem**
+* [Heroku](https://www.heroku.com/)
+
+
 # Diagrama Entidade-Relacionamento
  A seguir será demonstrado o diagrama entidade-relacionamento do sistema.
 
