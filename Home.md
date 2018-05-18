@@ -167,7 +167,7 @@ O foco do Zomato é disponibilizar informações do restaurante para o cliente, 
 | **Estudar Tecnologias que serão utilizadas**   | ✔️  | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
-| Modelar Interface e Experiencia de Usuário     |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
+| Modelar Interface e Experiencia de Usuário     |     |     | 🚧  |  🚧 |     |     |     |     |     |     |
 | Desenvolvimento da API                         |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Desenvolvimento do Sistema Web                 |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
