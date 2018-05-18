@@ -151,7 +151,9 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 Zomato é um sistema web e também um aplicativo, que permite a usuário encontrar restaurantes próximos e interagir com eles com avaliações, fotos no restaurante, informação se já esteve no restaurante, favoritar e compartilhar nas redes sociais.
 A partir dele, é informado alguns detalhes do restaurante, como telefone, endereço, tipo de restaurante, tipos de prato, preço e detalhes adicionais que o restaurante pode disponibilizar.  
 Há também informações de cardápios, apresentando uma lista ou uma imagem.  
-Os comentários de avaliações são pré-aprovados pelo restaurante.  
+Os comentários de avaliações são pré-aprovados pelo restaurante. 
+
+[https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
 
 ### Comparação do Zomato com o GoDinner
 O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
