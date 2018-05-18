@@ -138,7 +138,9 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
  A seguir será demonstrado o diagrama entidade-relacionamento do sistema.
 
 <div align="center">
+ <a href="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" target="_blank">
   <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" alt="Diagrama ER"/>
+ </a>
 </div>
 
 # Diagrama Casos de Uso
