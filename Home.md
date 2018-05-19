@@ -49,7 +49,7 @@ As técnicas utilizadas para o levantamento de requisitos foram <i>brainstorm</i
 ### Funcionais
 A seguir será listado os requisitos funcionais do sistema separados por restaurante, cliente a administrador
 #### Restaurante
-  **[RF01] Gerenciamento de Restaurantes**  
+  _**[RF01] Gerenciamento de Restaurantes**_  
   O sistema irá permitir cadastrar, editar e excluir o seu restaurante  
   **[RF02] Gerenciamento de Clientes**  
   O sistema irá permitir a visualização de clientes    
@@ -63,7 +63,7 @@ A seguir será listado os requisitos funcionais do sistema separados por restaur
   O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas  
   **[RF07] Modelar Planta do Restaurante**  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento feito em WebGL que chamará _Planner_  
-  **[RF08] Gerenciar postagens na rede social interna**  
+  _**[RF08] Gerenciar postagens na rede social interna**_  
   O sistema permitirá cadastrar, editar e excluir postagens  
 #### Cliente  
   **[RF09] Gerenciamento de Perfil**  
@@ -82,9 +82,9 @@ A seguir será listado os requisitos funcionais do sistema separados por restaur
   O sistema irá permitir o cliente avaliar o restaurante.  
   
 #### Administrador
-  **[RF16] Gerenciamento de Restaurantes**  
+  _**[RF16] Gerenciamento de Restaurantes**_  
   O sistema permitirá que o administrador possa visualizar todos os restaurantes cadastrados e suas informações  
-  **[RF17] Gerenciamento de Clientes**  
+  _**[RF17] Gerenciamento de Clientes**_  
   O sistema permitirá que o administrador possa visualizar todos os clientes cadastrados e suas informações  
   **[RF18] Relatório de Restaurantes**  
   O sistema terá geração de relatórios com informações dos restaurantes cadastrados, podendo ter filtros que separe por cidade, reputação ou quantidade de clientes.  
@@ -132,6 +132,7 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 
 **Hospedagem**
 * [Heroku](https://www.heroku.com/)
+* [Travis CI](https://travis-ci.org/)
 
 
 # Diagrama Entidade-Relacionamento
@@ -170,8 +171,8 @@ O foco do Zomato é disponibilizar informações do restaurante para o cliente, 
 | Estudar Sistemas semelhantes                   |     | ✔️  | 🚧  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Modelar Interface e Experiencia de Usuário     |     |     | 🚧  |  🚧 |     |     |     |     |     |     |
-| Desenvolvimento da API                         |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
-| Desenvolvimento do Sistema Web                 |     | ✔️  | 🚧 |  🚧   |     |     |     |     |     |      |
+| Desenvolvimento da API                         |     | ✔️   | 🚧 |  🚧   |     |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | ✔️   | 🚧 |  🚧   |     |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |     | 🚧 | 🚧  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |     |    | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |     |     |     | 🚧  | 🚧  |     |     |     |
