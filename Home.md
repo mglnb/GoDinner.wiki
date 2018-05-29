@@ -135,6 +135,8 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 * [Travis CI](https://travis-ci.org/)
 
 
+
+
 # Diagrama Entidade-Relacionamento
  A seguir será demonstrado o diagrama entidade-relacionamento do sistema.
 
@@ -146,6 +148,12 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 
 # Diagrama Casos de Uso
 A seguir será demonstrado o diagrama de casos de uso do sistema  
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/DiagramaCasoDeUso.jpg" alt="Diagrama de Casos de uso"/>
+</div>
+
+# Comparação com sistemas semelhantes
 
 ## Zomato
 
@@ -159,9 +167,7 @@ Os comentários de avaliações são pré-aprovados pelo restaurante.
 ### Comparação do Zomato com o GoDinner
 O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/DiagramaCasoDeUso.jpg" alt="Diagrama de Casos de uso"/>
-</div>
+
 
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
