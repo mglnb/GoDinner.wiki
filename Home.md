@@ -187,15 +187,15 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 # Cronograma
 |                                                | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Levantar Requisitos**                        | ✔️  | ✔️  |     |     |     |     |     |     |     |     |
-| **Estudar Tecnologias que serão utilizadas**   | ✔️  | ✔️  | ✔️  |     |     |     |     |     |     |     |
+| **Levantar Requisitos**                        | ✔️  | ✔️  |    |     |     |     |     |     |     |     |
+| **Estudar Tecnologias que serão utilizadas**   | ✔️  | ✔️  | ✔️ |     |     |     |     |     |     |     |
 | Estudar Sistemas semelhantes                   |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
-| Modelar Interface e Experiencia de Usuário     |     |     | ✔️  |  🚧 |     |     |     |     |     |     |
-| Desenvolvimento da API                         |     | ✔️   | ✔️ | ✔️   |     |     |     |     |     |      |
-| Desenvolvimento do Sistema Web                 |     | ✔️   | ✔️ |  ✔️   |     |     |     |     |     |      |
-| Implementar sistema no servidor                |     |     |       | 🚧 | 🚧  |     |     |     |     |     |
-| Desenvolver controle de acesso                 |     |     |      |    | 🚧  |  🚧 |     |     |     |     |
+| Modelar Interface e Experiencia de Usuário     |     |     | ✔️ |  ✔️  |     |     |     |     |     |     |
+| Desenvolvimento da API                         |     | ✔️  | ✔️ | ✔️  |     |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ |     |     |     |     |     |      |
+| Implementar sistema no servidor                |     |     |      | ✔️ | ✔️  |     |     |     |     |     |
+| Desenvolver controle de acesso                 |     |     |      |     | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |      |     |     | 🚧  | 🚧  |     |     |     |
 | Desenvolver comunicação em tempo real para o estado das mesas |      |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
 | Desenvolver Aplicativo Restaurante             |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |
