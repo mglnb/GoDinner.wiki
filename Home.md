@@ -19,6 +19,33 @@ Professor Mestre Angelo Gonçalves Luz
 O setor gastronômico esteve em constante crescimento nestes últimos anos. O hábito de se alimentar fora tem sido cada vez mais incorporado ao dia a dia dos brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes. Segundo ao blog “Gestão De Restaurantes”, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas reclamações, e varias outras necessidades, surgiu o projeto GoDinner que irá conter estas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
 </p>
 
+# Referencial Teórico
+
+A seguir será demonstrado o referencial teórico que fundou a ideia do projeto.
+
+
+## A utilização de _softwares_ no setor gastronômico
+
+Atualmente a utilização de _softwares_ no mercado gastronômico já conta com diversos sistemas de controle de estoque, financeiro, pedidos e etc. A utilização de _softwares_, segundo Rigodanzo e Paz (2006, p. 3), “tem por objetivo maior proporcionar um melhor atendimento ao cliente, pelos resultados imediatamente oferecidos”.  
+
+Em um estudo apresentado pela SEBRAE (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas) em Abril de 2014, foram geradas algumas oportunidades para o mercado de software graças à realização da Copa do Mundo em 2014 e das Olimpíadas em 2016 no Brasil. Segundo o SEBRAE (2015), bares e restaurantes investirão em software para atrair o público consumidor, já que estes “se tornaram um grande diferencial para conquistar um público cada vez mais informatizado e conectado” (SEBRAE, 2015, p. 1). 
+
+## Sistema Semelhante
+
+### Zomato
+
+Zomato é um sistema web e também um aplicativo, que permite a usuário encontrar restaurantes próximos e interagir com eles com avaliações, fotos no restaurante, informação se já esteve no restaurante, favoritar e compartilhar nas redes sociais.
+A partir dele, é informado alguns detalhes do restaurante, como telefone, endereço, tipo de restaurante, tipos de prato, preço e detalhes adicionais que o restaurante pode disponibilizar.  
+Há também informações de cardápios, apresentando uma lista ou uma imagem.  
+Os comentários de avaliações são pré-aprovados pelo restaurante. 
+
+[https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
+
+### Comparação do Zomato com o GoDinner
+O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
+
+
+
 # Objetivos
 Nessa seção serão abordados o objetivo geral e os específicos.
 ## Objetivo Geral
@@ -39,6 +66,8 @@ A seguir será listado os objetivos específicos do sistema.
 * Desenvolver Aplicativo para Restaurante
 * Desenvolver Aplicativo para Cliente
 * Implantar sistema em um servidor
+
+
 
 # Requisitos  
 
@@ -152,20 +181,6 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 <div align="center">
   <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/DiagramaCasoDeUso.jpg" alt="Diagrama de Casos de uso"/>
 </div>
-
-# Comparação com sistemas semelhantes
-
-## Zomato
-
-Zomato é um sistema web e também um aplicativo, que permite a usuário encontrar restaurantes próximos e interagir com eles com avaliações, fotos no restaurante, informação se já esteve no restaurante, favoritar e compartilhar nas redes sociais.
-A partir dele, é informado alguns detalhes do restaurante, como telefone, endereço, tipo de restaurante, tipos de prato, preço e detalhes adicionais que o restaurante pode disponibilizar.  
-Há também informações de cardápios, apresentando uma lista ou uma imagem.  
-Os comentários de avaliações são pré-aprovados pelo restaurante. 
-
-[https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
-
-### Comparação do Zomato com o GoDinner
-O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
 
 
 
