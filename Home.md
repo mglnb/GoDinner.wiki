@@ -212,11 +212,9 @@ Legenda:
 
 # Referências
 
-Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ (Acesso em: 04 de Abril de 2017).  
+Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ Acesso em: 04/04/2018.  
   
 RIGODANZO, Alexandro Vicente; PAZ, Carolina. A importância da informatização
-em restaurantes. 2006. Disponível em: <
-http://assesc.edu.br/download/3_jornada_cientifica/importancia_informatizacao_resta
-urantes.pdf>. Acesso em: 04-Set-2014.
+em restaurantes. 2006. Disponível em: http://assesc.edu.br/download/3_jornada_cientifica/importancia_informatizacao_restaurantes.pdf. Acesso em: 20/04/2018.
 
 
