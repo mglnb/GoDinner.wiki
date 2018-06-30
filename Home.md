@@ -28,7 +28,7 @@ A seguir será demonstrado o referencial teórico que fundou a ideia do projeto.
 
 Atualmente a utilização de _softwares_ no mercado gastronômico já conta com diversos sistemas de controle de estoque, financeiro, pedidos e etc. A utilização de _softwares_, segundo Rigodanzo e Paz (2006, p. 3), “tem por objetivo maior proporcionar um melhor atendimento ao cliente, pelos resultados imediatamente oferecidos”.  
 
-Em um estudo apresentado pela SEBRAE (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas) em Abril de 2014, foram geradas algumas oportunidades para o mercado de software graças à realização da Copa do Mundo em 2014 e das Olimpíadas em 2016 no Brasil. Segundo o SEBRAE (2015), bares e restaurantes investirão em software para atrair o público consumidor, já que estes “se tornaram um grande diferencial para conquistar um público cada vez mais informatizado e conectado” (SEBRAE, 2015, p. 1). 
+Em um estudo apresentado pela SEBRAE (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas) em Abril de 2014, foram geradas algumas oportunidades para o mercado de software graças à realização da Copa do Mundo em 2014 e das Olimpíadas em 2016 no Brasil.
 
 ## Sistema Semelhante
 
@@ -212,6 +212,11 @@ Legenda:
 
 # Referências
 
-Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ (Acesso em: 04 de Abril de 2017).
+Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ (Acesso em: 04 de Abril de 2017).  
+  
+RIGODANZO, Alexandro Vicente; PAZ, Carolina. A importância da informatização
+em restaurantes. 2006. Disponível em: <
+http://assesc.edu.br/download/3_jornada_cientifica/importancia_informatizacao_resta
+urantes.pdf>. Acesso em: 04-Set-2014.
 
 
