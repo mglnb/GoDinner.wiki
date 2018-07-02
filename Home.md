@@ -193,7 +193,7 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Modelar Interface e Experiencia de Usuário     |     |     | ✔️ |  ✔️  |     |     |     |     |     |     |
 | Desenvolvimento da API                         |     | ✔️  | ✔️ | ✔️  |     |     |     |     |     |      |
-| Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ |     |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ | 🚧 |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |      | ✔️ | ✔️  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |      |     | 🚧  |  🚧 |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |      |     |     | 🚧  | 🚧  |     |     |     |
