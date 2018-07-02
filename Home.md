@@ -169,11 +169,21 @@ Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Faceb
 # Diagrama Entidade-Relacionamento
  A seguir será demonstrado o diagrama entidade-relacionamento do sistema.
 
+### Usuário
 <div align="center">
- <a href="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" target="_blank">
-  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/1x/Prancheta%201-100.jpg" alt="Diagrama ER"/>
- </a>
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/UserER.png" alt="Diagrama de Usuários"/>
 </div>
+
+### Restaurante
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/RestaurantER.png" alt="Diagrama de Restaurantes"/>
+</div>
+
+### Cliente
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/ClientER.png" alt="Diagrama de Clientes"/>
+</div>
+
 
 # Diagrama Casos de Uso
 A seguir será demonstrado o diagrama de casos de uso do sistema  
