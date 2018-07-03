@@ -21,14 +21,21 @@ O setor gastronômico esteve em constante crescimento nestes últimos anos. O h�
 
 # Referencial Teórico
 
-A seguir será demonstrado o referencial teórico que fundou a ideia do projeto.
+A seguir será demonstrado o referencial teórico que fundamenta a proposta deste projeto que tem o foco o desenvolvimento de um sistema para gerenciamento de estabelecimentos comerciais gastronômicos. Como a plataforma contará com sistema web e aplicativo móvel, o referencial teórico tratará do funcionamento desse tipo de aplicativo, contando com aplicativo semelhante ao que foi desenvolvido.
 
+## Dispositivos Móveis
+Atualmente a utilização de _smartphone_ costuma ser parte da rotina na vida das pessoas.   
+"O Brasil conta com 306 milhões de dispositivos conectados a internet, a maioria (154 milhões) telefones inteligentes, segundo um estudo divulgado nesta quinta-feira em São Paulo pela universidade Fundação Getulio Vargas (FGV)." (REVISTA EXAME, 2015). 
 
-## A utilização de _softwares_ no setor gastronômico
+## Plataformas
+Existem diversas plataformas em uso constante no mercado, sendo essas o meio que o usuário interaja com os aplicativos.
+As plataformas que dominam o mercado atualmente são:
+* Android
+* IOs
+* Windows Phone
 
-Atualmente a utilização de _softwares_ no mercado gastronômico já conta com diversos sistemas de controle de estoque, financeiro, pedidos e etc. A utilização de _softwares_, segundo Rigodanzo e Paz (2006, p. 3), “tem por objetivo maior proporcionar um melhor atendimento ao cliente, pelos resultados imediatamente oferecidos”.  
-
-Em um estudo apresentado pela SEBRAE (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas) em Abril de 2014, foram geradas algumas oportunidades para o mercado de software graças à realização da Copa do Mundo em 2014 e das Olimpíadas em 2016 no Brasil.
+De acordo com um dos últimos relatórios da IDC (2017) o Android está em primeiro em utilizações do mercado:
+![Tabela IDC](https://img1.ibxk.com.br/2017/07/18/18150233955153.jpg?w=700)
 
 ## Sistema Semelhante
 
@@ -224,7 +231,8 @@ Legenda:
 
 Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ Acesso em: 04/04/2018.  
   
-RIGODANZO, Alexandro Vicente; PAZ, Carolina. A importância da informatização
-em restaurantes. 2006. Disponível em: http://assesc.edu.br/download/3_jornada_cientifica/importancia_informatizacao_restaurantes.pdf. Acesso em: 20/04/2018.
+REVISTA EXAME (2015). Número de smartphones supera o número de computadores
+no Brasil.  Disponível em: http://exame.abril.com.br/tecnologia/noticias/numero-de-smartphones-supera-o-decomputadores-no-brasil. Acesso em: 02/07/2018. 
 
+IDC (2017). Smartphone OS Market Share.  Disponível em: https://www.idc.com/promo/smartphone-market-share/os. Acesso em: 02/07/2018. 
 
