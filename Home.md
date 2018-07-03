@@ -19,49 +19,6 @@ Professor Mestre Angelo Gonçalves Luz
 O setor gastronômico esteve em constante crescimento nestes últimos anos. O hábito de se alimentar fora tem sido cada vez mais incorporado ao dia a dia dos brasileiros, e com o crescimento, os clientes começam a ficar mais exigentes. Segundo ao blog “Gestão De Restaurantes”, entre as reclamações mais comuns dos clientes, existe a desatenção dos garçons, a demora na chegada de pratos e a falta de informação sobre o cardápio. Visando estas reclamações, e varias outras necessidades, surgiu o projeto GoDinner que irá conter estas informações para o cliente, e ao mesmo tempo permitir que o estabelecimento aproveite o sistema para aumentar suas vendas.
 </p>
 
-# Referencial Teórico
-
-A seguir será demonstrado o referencial teórico que fundamenta a proposta deste projeto que tem o foco o desenvolvimento de um sistema para gerenciamento de estabelecimentos comerciais gastronômicos. Como a plataforma contará com sistema web e aplicativo móvel, o referencial teórico tratará do funcionamento desse tipo de aplicativo, contando com aplicativo semelhante ao que foi desenvolvido.
-
-## Dispositivos Móveis
-Atualmente a utilização de _smartphone_ costuma ser parte da rotina na vida das pessoas.   
-"O Brasil conta com 306 milhões de dispositivos conectados a internet, a maioria (154 milhões) telefones inteligentes, segundo um estudo divulgado nesta quinta-feira em São Paulo pela universidade Fundação Getulio Vargas (FGV)." (REVISTA EXAME, 2015). 
-
-## Plataformas
-Existem diversas plataformas em uso constante no mercado, sendo essas o meio que o usuário interaja com os aplicativos.
-As plataformas que dominam o mercado atualmente são:
-* Android
-* IOs
-* Windows Phone
-
-De acordo com um dos últimos relatórios da IDC (2017) o Android está em primeiro em utilizações do mercado:
-![Tabela IDC](https://img1.ibxk.com.br/2017/07/18/18150233955153.jpg?w=700)
-
-## Desenvolvimento Mobile
-Com o crescimento do mercado mobile o desenvolvimento de aplicações móveis se tornou uma nova oportunidade para desenvolvedores e empresas. Junto com esse crescimento, os usuários buscam cada vez mais por aplicações que os satisfaçam, sendo aplicações de entretenimento, uso no trabalho, ou sistemas corporativos.   
-
-  
-Segundo Ambros (2013), são três tipos de desenvolvimento mobile: híbrido, nativo e web.
-
-* **Aplicativos Web (PWA)**: são aplicações que dependem do acesso pelo navegador, utilizando no desenvolvimento, apenas tecnologias web, como HTML5, Javascript e CSS, e não necessitam que o usuário instale o aplicativo no celular.
-* **Aplicativos Nativos**: são aplicativos desenvolvidos especificamente para determinado sistema operacional, podendo ter acesso a todos recursos de hardware e software do dispositivo, podem ser adquiridos por meio de lojas, como Google Play para Android e App Store para dispositivos IOs.
-* **Aplicativos Híbridos**: são aplicativos que não são nem totalmente nativos, nem totalmente web.
-Estas aplicações conseguem consumir diversos recursos nativos do dispositivo, e também ser desenvolvido utilizando tecnologias web. Estas aplicações podem ser desenvolvidas para Android e IOS utilizando o mesmo código-fonte, reduzindo os custos de produção.
-
-## Sistema Semelhante
-
-### Zomato
-
-Zomato é um sistema web e também um aplicativo, que permite a usuário encontrar restaurantes próximos e interagir com eles com avaliações, fotos no restaurante, informação se já esteve no restaurante, favoritar e compartilhar nas redes sociais.
-A partir dele, é informado alguns detalhes do restaurante, como telefone, endereço, tipo de restaurante, tipos de prato, preço e detalhes adicionais que o restaurante pode disponibilizar.  
-Há também informações de cardápios, apresentando uma lista ou uma imagem.  
-Os comentários de avaliações são pré-aprovados pelo restaurante. 
-
-[https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
-
-#### Comparação do Zomato com o GoDinner
-O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
-
 
 
 # Objetivos
@@ -154,6 +111,52 @@ Durante o cadastro o endereço do cliente será preenchido automaticamente ao di
 Permitirá que o cliente se cadastre ou entre utilizando as credenciais do Facebook e Google  
 **[RNF06] Somente o restaurante poderá gerenciar suas próprias postagens**  
 **[RNF07] Utilizar WebSocket para comunicação em tempo real**  
+
+
+
+# Referencial Teórico
+
+A seguir será demonstrado o referencial teórico que fundamenta a proposta deste projeto que tem o foco o desenvolvimento de um sistema para gerenciamento de estabelecimentos comerciais gastronômicos. Como a plataforma contará com sistema web e aplicativo móvel, o referencial teórico tratará do funcionamento desse tipo de aplicativo, contando com aplicativo semelhante ao que foi desenvolvido.
+
+## Dispositivos Móveis
+Atualmente a utilização de _smartphone_ costuma ser parte da rotina na vida das pessoas.   
+"O Brasil conta com 306 milhões de dispositivos conectados a internet, a maioria (154 milhões) telefones inteligentes, segundo um estudo divulgado nesta quinta-feira em São Paulo pela universidade Fundação Getulio Vargas (FGV)." (REVISTA EXAME, 2015). 
+
+## Plataformas
+Existem diversas plataformas em uso constante no mercado, sendo essas o meio que o usuário interaja com os aplicativos.
+As plataformas que dominam o mercado atualmente são:
+* Android
+* IOs
+* Windows Phone
+
+De acordo com um dos últimos relatórios da IDC (2017) o Android está em primeiro em utilizações do mercado:
+![Tabela IDC](https://img1.ibxk.com.br/2017/07/18/18150233955153.jpg?w=700)
+
+## Desenvolvimento Mobile
+Com o crescimento do mercado mobile o desenvolvimento de aplicações móveis se tornou uma nova oportunidade para desenvolvedores e empresas. Junto com esse crescimento, os usuários buscam cada vez mais por aplicações que os satisfaçam, sendo aplicações de entretenimento, uso no trabalho, ou sistemas corporativos.   
+
+  
+Segundo Ambros (2013), são três tipos de desenvolvimento mobile: híbrido, nativo e web.
+
+* **Aplicativos Web (PWA)**: são aplicações que dependem do acesso pelo navegador, utilizando no desenvolvimento, apenas tecnologias web, como HTML5, Javascript e CSS, e não necessitam que o usuário instale o aplicativo no celular.
+* **Aplicativos Nativos**: são aplicativos desenvolvidos especificamente para determinado sistema operacional, podendo ter acesso a todos recursos de hardware e software do dispositivo, podem ser adquiridos por meio de lojas, como Google Play para Android e App Store para dispositivos IOs.
+* **Aplicativos Híbridos**: são aplicativos que não são nem totalmente nativos, nem totalmente web.
+Estas aplicações conseguem consumir diversos recursos nativos do dispositivo, e também ser desenvolvido utilizando tecnologias web. Estas aplicações podem ser desenvolvidas para Android e IOS utilizando o mesmo código-fonte, reduzindo os custos de produção.
+
+## Sistema Semelhante
+
+### Zomato
+
+Zomato é um sistema web e também um aplicativo, que permite a usuário encontrar restaurantes próximos e interagir com eles com avaliações, fotos no restaurante, informação se já esteve no restaurante, favoritar e compartilhar nas redes sociais.
+A partir dele, é informado alguns detalhes do restaurante, como telefone, endereço, tipo de restaurante, tipos de prato, preço e detalhes adicionais que o restaurante pode disponibilizar.  
+Há também informações de cardápios, apresentando uma lista ou uma imagem.  
+Os comentários de avaliações são pré-aprovados pelo restaurante. 
+
+[https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
+
+#### Comparação do Zomato com o GoDinner
+O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
+
 
 # Tecnologias
 **Front-end**  
