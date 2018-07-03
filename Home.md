@@ -37,6 +37,17 @@ As plataformas que dominam o mercado atualmente são:
 De acordo com um dos últimos relatórios da IDC (2017) o Android está em primeiro em utilizações do mercado:
 ![Tabela IDC](https://img1.ibxk.com.br/2017/07/18/18150233955153.jpg?w=700)
 
+## Desenvolvimento Mobile
+Com o crescimento do mercado mobile o desenvolvimento de aplicações móveis se tornou uma nova oportunidade para desenvolvedores e empresas. Junto com esse crescimento, os usuários buscam cada vez mais por aplicações que os satisfaçam, sendo aplicações de entretenimento, uso no trabalho, ou sistemas corporativos.   
+
+  
+Segundo Ambros (2013), são três tipos de desenvolvimento mobile: híbrido, nativo e web.
+
+* **Aplicativos Web (PWA)**: são aplicações que dependem do acesso pelo navegador, utilizando no desenvolvimento, apenas tecnologias web, como HTML5, Javascript e CSS, e não necessitam que o usuário instale o aplicativo no celular.
+* **Aplicativos Nativos**: são aplicativos desenvolvidos especificamente para determinado sistema operacional, podendo ter acesso a todos recursos de hardware e software do dispositivo, podem ser adquiridos por meio de lojas, como Google Play para Android e App Store para dispositivos IOs.
+* **Aplicativos Híbridos**: são aplicativos que não são nem totalmente nativos, nem totalmente web.
+Estas aplicações conseguem consumir diversos recursos nativos do dispositivo, e também ser desenvolvido utilizando tecnologias web. Estas aplicações podem ser desenvolvidas para Android e IOS utilizando o mesmo código-fonte, reduzindo os custos de produção.
+
 ## Sistema Semelhante
 
 ### Zomato
@@ -48,7 +59,7 @@ Os comentários de avaliações são pré-aprovados pelo restaurante.
 
 [https://www.zomato.com/pt/](https://www.zomato.com/pt/) 
 
-### Comparação do Zomato com o GoDinner
+#### Comparação do Zomato com o GoDinner
 O foco do Zomato é disponibilizar informações do restaurante para o cliente, não tendo funções de pedidos, nem demais funcionalidades que o GoDinner haverá, como visualização da ocupação das mesas em tempo real, rede social interna, modelagem da planta do restaurante.  
 
 
@@ -229,10 +240,16 @@ Legenda:
 
 # Referências
 
-Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/ Acesso em: 04/04/2018.  
+Gestão de Restaurantes (2017). Do que mais reclamam os clientes em restaurantes e como fugir dos erros comuns. Disponível em: <http://gestaoderestaurantes.com.br/blog/index.php/2017/11/09/do-que-mais-reclamam-os-clientes-em-restaurantes-e-como-fugir-dos-erros-comuns/>. Acesso em: 04/04/2018.  
   
 REVISTA EXAME (2015). Número de smartphones supera o número de computadores
-no Brasil.  Disponível em: http://exame.abril.com.br/tecnologia/noticias/numero-de-smartphones-supera-o-decomputadores-no-brasil. Acesso em: 02/07/2018. 
+no Brasil.  Disponível em: <http://exame.abril.com.br/tecnologia/noticias/numero-de-smartphones-supera-o-decomputadores-no-brasil>. Acesso em: 02/07/2018.   
 
-IDC (2017). Smartphone OS Market Share.  Disponível em: https://www.idc.com/promo/smartphone-market-share/os. Acesso em: 02/07/2018. 
+IDC (2017). Smartphone OS Market Share.  Disponível em: <https://www.idc.com/promo/smartphone-market-share/os>. Acesso em: 02/07/2018.   
+
+AMBROS, Luisa (2013). Diferença entre aplicativos nativos, híbridos e mobile web
+apps. Disponível em: <http://www.luisaambros.com/blog/diferenca-entre-aplicativos-nativos-hibridos-e-mobile-web-apps/>.
+Acesso em: 02/07/2018.  
+
+ZOMATO. Disponível em: <https://www.zomato.com/about>. Acesso em: 04/04/2018.  
 
