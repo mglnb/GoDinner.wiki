@@ -11,7 +11,7 @@ Plataforma para gerenciamento de pedidos de restaurantes e lancherias.
 Miguel Novack Boanova - miguelboanova@hotmail.com
 
 ## Orientador
-Professor Mestre Angelo Gonçalves Luz  
+Professor Mestre Angelo Gonçalves da Luz  
   
 
 # Motivação/Justificativa
