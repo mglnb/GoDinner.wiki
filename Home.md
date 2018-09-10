@@ -38,7 +38,6 @@ A seguir será listado os objetivos específicos do sistema.
 * Desenvolver Sistema Web
 * Desenvolver Comunicação em tempo real para as mesas.
 * Desenvolver ferramenta de modelar plantas (_Planner_)
-* Desenvolver Aplicativo para Restaurante
 * Desenvolver Aplicativo para Cliente
 * Implantar sistema em um servidor
 
@@ -63,38 +62,34 @@ A seguir será listado os requisitos funcionais do sistema separados por restaur
   O sistema irá permitir cadastrar, editar e excluir mesas  
   **[RF05] Gerenciamento de Cardápio**    
   O sistema irá permitir cadastrar, editar e excluir e ativar promoções no cardápio  
-  **[RF06] Gerenciamento de Reservas**  
-  O sistema irá permitir o restaurante escolha se aceitará reservas, e então cadastrar, editar e excluir elas  
-  **[RF07] Modelar Planta do Restaurante**  
+  **[RF06] Modelar Planta do Restaurante**  
   O sistema contará com uma tecnologia para modelagem de planta do estabelecimento feito em WebGL que chamará _Planner_  
-  _**[RF08] Gerenciar postagens na rede social interna**_  
+  _**[RF07] Gerenciar postagens na rede social interna**_  
   O sistema permitirá cadastrar, editar e excluir postagens  
 #### Cliente  
-  **[RF09] Gerenciamento de Perfil**  
+  **[RF08] Gerenciamento de Perfil**  
   O sistema irá permitir o cliente se cadastrar, editar e excluir seu perfil   
-  **[RF10] Gerenciamento de Pedidos**  
+  **[RF09] Gerenciamento de Pedidos**  
   O sistema irá permitir o cliente realizar pedidos, visualizar o andamento e cancelar   
-  **[RF11] Verificar mesas ocupadas em tempo real**  
+  **[RF10] Verificar mesas ocupadas em tempo real**  
   O sistema irá permitir o cliente verificar quais mesas estão ocupadas através da planta  
-  **[RF12] Gerenciamento de Reservas**  
-  O sistema irá permitir o cliente reservar e cancelar sua reserva      
-  **[RF13] Ocupar mesa**  
+  **[RF11] Ocupar mesa**  
   O sistema irá permitir o cliente alterar o estado da mesa para ocupada    
-  **[RF14] Navegar na rede social interna**  
+  **[RF12] Navegar na rede social interna**  
   O sistema irá permitir o cliente visualizar e interagir com comentários, _likes_, e compartilhar as postagens dos restaurantes  
-  **[RF15] Avaliar Restaurante**  
+  **[RF13] Avaliar Restaurante**  
   O sistema irá permitir o cliente avaliar o restaurante.  
   
 #### Administrador
-  _**[RF16] Gerenciamento de Restaurantes**_  
+  _**[RF14] Gerenciamento de Restaurantes**_  
   O sistema permitirá que o administrador possa visualizar todos os restaurantes cadastrados e suas informações  
-  _**[RF17] Gerenciamento de Clientes**_  
+  _**[RF15] Gerenciamento de Clientes**_  
   O sistema permitirá que o administrador possa visualizar todos os clientes cadastrados e suas informações  
-  **[RF18] Relatório de Restaurantes**  
+  **[RF16] Relatório de Restaurantes**  
   O sistema terá geração de relatórios com informações dos restaurantes cadastrados, podendo ter filtros que separe por cidade, reputação ou quantidade de clientes.  
-  **[RF19] Relatório de Clientes**  
+  **[RF17] Relatório de Clientes**  
   O sistema terá geração de relatórios com informações dos clientes cadastrados.  
-  **[RF20] Modelar Planta de Restaurante**  
+  **[RF18] Modelar Planta de Restaurante**  
   O sistema permitirá que o administrador faça a modelagem para o restaurante, caso o mesmo queira.  
 
 
@@ -224,12 +219,11 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 | Modelar Diagrama ER                            |     | ✔️  | ✔️  |     |     |     |     |     |     |     |
 | Modelar Interface e Experiencia de Usuário     |     |     | ✔️ |  ✔️  |     |     |     |     |     |     |
 | Desenvolvimento da API                         |     | ✔️  | ✔️ | ✔️  |     |     |     |     |     |      |
-| Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ | 🚧 |     |     |     |     |      |
+| Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ | ✔️ |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |      | ✔️ | ✔️  |     |     |     |     |     |
-| Desenvolver controle de acesso                 |     |     |      |     | 🚧  |  🚧 |     |     |     |     |
-| Desenvolver QR Code para mesas                 |     |     |      |     |     | 🚧  | 🚧  |     |     |     |
+| Desenvolver controle de acesso                 |     |     |      |     | ✔️ |  ✔️  |     |     |     |     |
+| Desenvolver QR Code para mesas                 |     |     |      |     |    |  | 🚧  |  🚧    |     |     |
 | Desenvolver comunicação em tempo real para o estado das mesas |      |     |     |     |     | 🚧  | 🚧  | 🚧  |     |     |
-| Desenvolver Aplicativo Restaurante             |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  |     |
 | Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
 | Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
 
