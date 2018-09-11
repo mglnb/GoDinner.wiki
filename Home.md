@@ -156,10 +156,10 @@ O foco do Zomato é disponibilizar informações do restaurante para o cliente, 
 # Tecnologias
 **Front-end**  
 * [ReactJS](https://reactjs.org/)
-  * [Styled Components (CSS-in-JS)](https://www.styled-components.com/)
   * [Apollo](https://www.apollographql.com/)
   * [GraphQL](http://graphql.org/)
   * [Semantic UI](https://react.semantic-ui.com/)
+  * [React Native](https://facebook.github.io/react-native/)
 * [Javascript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
   * [WebGL](https://developer.mozilla.org/pt-BR/docs/Web/API/WebGL_API)
   * [Socket.IO](https://socket.io/)
