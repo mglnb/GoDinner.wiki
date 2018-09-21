@@ -187,17 +187,17 @@ O foco do Zomato é disponibilizar informações do restaurante para o cliente, 
 
 ### Usuário
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/UserER.png" alt="Diagrama de Usuários"/>
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/UserER.png" alt="Diagrama de Usuários"/>
 </div>
 
 ### Restaurante
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/RestaurantER.png" alt="Diagrama de Restaurantes"/>
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/RestaurantER.png" alt="Diagrama de Restaurantes"/>
 </div>
 
 ### Cliente
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/master/wiki/ClientER.png" alt="Diagrama de Clientes"/>
+  <img src="https://raw.githubusercontent.com/mglnb/GoDinner/dev/wiki/ClientER.png" alt="Diagrama de Clientes"/>
 </div>
 
 
