@@ -230,7 +230,7 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 
 Legenda:  
 
-⏳ : Tarefa em andamento.
+⏳ : Tarefa em andamento.  
 🚧 : Tarefas a realizar.  
 ✔️ : Tarefas realizadas.  
 ⚠️ : Tarefas atrasadas.  
