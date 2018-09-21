@@ -223,13 +223,14 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 | Implementar sistema no servidor                |     |     |      | ✔️ | ✔️  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |      |     | ✔️ |  ✔️  |     |     |     |     |
 | Desenvolver QR Code para mesas                 |     |     |      |     |    |  | ✔️  |      |     |     |
-| Desenvolver comunicação em tempo real para o estado das mesas |      |     |     |     |     | ✔️  | 🚧  | 🚧  |     |     |
+| Desenvolver comunicação em tempo real para o estado das mesas |      |     |     |     |     | ✔️  | ⏳  | 🚧  |     |     |
 | Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
-| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
+| Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | ⏳  | 🚧  | 🚧  |
 
 
 Legenda:  
-  
+
+⏳ : Tarefa em andamento.
 🚧 : Tarefas a realizar.  
 ✔️ : Tarefas realizadas.  
 ⚠️ : Tarefas atrasadas.  
