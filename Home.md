@@ -222,7 +222,7 @@ A seguir será demonstrado o diagrama de casos de uso do sistema
 | Desenvolvimento do Sistema Web                 |     | ✔️  | ✔️ |  ✔️ | ✔️ |     |     |     |     |      |
 | Implementar sistema no servidor                |     |     |      | ✔️ | ✔️  |     |     |     |     |     |
 | Desenvolver controle de acesso                 |     |     |      |     | ✔️ |  ✔️  |     |     |     |     |
-| Desenvolver QR Code para mesas                 |     |     |      |     |    |  | 🚧  |  🚧    |     |     |
+| Desenvolver QR Code para mesas                 |     |     |      |     |    |  | ✔️  |      |     |     |
 | Desenvolver comunicação em tempo real para o estado das mesas |      |     |     |     |     | ✔️  | 🚧  | 🚧  |     |     |
 | Desenvolver _Planner_                          |     |     |     |     |     |     | 🚧  | 🚧  | 🚧  | 🚧  |
 | Desenvolver Aplicativo Cliente                 |     |     |     |     |     |     |      | 🚧  | 🚧  | 🚧  |
