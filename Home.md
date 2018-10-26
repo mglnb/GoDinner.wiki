@@ -24,7 +24,7 @@ O setor gastronômico esteve em constante crescimento nestes últimos anos. O h�
 # Objetivos
 Nessa seção serão abordados o objetivo geral e os específicos.
 ## Objetivo Geral
-<p align="justify">O Objetivo geral do projeto é desenvolver um sistema para simplificar tarefas cotidianas do restaurante, onde o mesmo poderá administrar pedidos, divulgar seu espaço e gerenciar a quantidade de pessoas no estabelecimento, e também um lugar para o cliente receber essas informações, e poder interagir com elas. </p>
+<p align="justify">O Objetivo geral do projeto é desenvolver um sistema para simplificar tarefas cotidianas do restaurante, onde o mesmo poderá administrar pedidos, divulgar seu espaço e gerenciar a quantidade de pessoas no estabelecimento, e também um lugar para o cliente onde contará com um sistema de mesas em tempo real mostrando a disponibilidade de mesas, ocupar a mesa através da leitura de QR Code, realizar pedido após ocupar a mesa, visualizar o mapa com todos estabelecimentos cadastrados no sistema, e interagir com postagens do restaurante. </p>
 
 ## Objetivos Específicos
 A seguir será listado os objetivos específicos do sistema.
