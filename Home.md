@@ -2,10 +2,14 @@
 <img alt="Logo Senac" src="https://mglnb.github.io/GoDinner/wiki/SenacLogo.jpg">
 </div>
 
+
 GoDinner
 ======================
 
 Plataforma para gerenciamento de pedidos de restaurantes e lancherias.  
+  
+Artigo disponível em: [https://www.overleaf.com/read/scstrdhpcghq](https://www.overleaf.com/read/scstrdhpcghq)
+
 
 ## Orientando
 Miguel Novack Boanova - miguelboanova@hotmail.com
